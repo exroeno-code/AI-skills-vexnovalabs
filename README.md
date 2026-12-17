@@ -1,4 +1,4 @@
-# Vexnova Labs — AI Skills Archive
+# Vexnova Labs — AI Skills 
 
 **A curated archive of reusable AI skill files, maintained by Vexnova Labs.**
 
