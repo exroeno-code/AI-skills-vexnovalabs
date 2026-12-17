@@ -2,7 +2,7 @@
 
 All skill packages are grouped by practical domain. Every skill retains its own folder and its supporting files.
 
-**181 skills** are archived: 121 Claude-oriented packages, 17 EurekaClaw research skills, and 43 VEXNOVA-authored skill packages.
+**206 skills** are archived: 121 Claude-oriented packages, 17 EurekaClaw research skills, 43 VEXNOVA-authored skill packages, and 25 externally sourced skill entries.
 
 ## Claude skill archive
 
@@ -258,3 +258,45 @@ These 43 original workflow packages extend the archive's coverage. They are port
 - [`spreadsheet-engineering`](../research-and-documents/spreadsheet-engineering/SKILL.md) — Build auditable spreadsheets with formula validation.
 - [`presentation-engineering`](../research-and-documents/presentation-engineering/SKILL.md) — Create evidence-led, audience-focused slide decks.
 - [`pdf-document-engineering`](../research-and-documents/pdf-document-engineering/SKILL.md) — Generate and inspect accessible, reliable PDFs.
+
+
+## External skill imports
+
+These entries preserve upstream `SKILL.md` content and license files. Supporting runtime code, reference datasets, and dependencies may not be included; consult [external import notes](EXTERNAL-SKILL-IMPORTS.md) before activation.
+
+### Design and Media — UI UX Pro Max
+
+- [`ui-ux-pro-max`](../design-and-media/external/ui-ux-pro-max/ui-ux-pro-max/SKILL.md)
+- [`design-system`](../design-and-media/external/ui-ux-pro-max/design-system/SKILL.md)
+- [`design`](../design-and-media/external/ui-ux-pro-max/design/SKILL.md)
+- [`ui-styling`](../design-and-media/external/ui-ux-pro-max/ui-styling/SKILL.md)
+- [`brand`](../design-and-media/external/ui-ux-pro-max/brand/SKILL.md)
+- [`banner-design`](../design-and-media/external/ui-ux-pro-max/banner-design/SKILL.md)
+- [`slides`](../design-and-media/external/ui-ux-pro-max/slides/SKILL.md)
+
+### AI Agent Engineering
+
+- [`cangjie-skill`](../ai-agent-engineering/external/cangjie-skill/cangjie-skill/SKILL.md)
+- [`task-observer`](../ai-agent-engineering/external/task-observer/task-observer/SKILL.md)
+
+### Software Engineering — 100x Engineer
+
+- [`100x`](../software-engineering/external/100x-engineer/100x/SKILL.md)
+- [`100x-adhd`](../software-engineering/external/100x-engineer/100x-adhd/SKILL.md)
+- [`100x-bakeoff`](../software-engineering/external/100x-engineer/100x-bakeoff/SKILL.md)
+- [`100x-continue`](../software-engineering/external/100x-engineer/100x-continue/SKILL.md)
+- [`100x-grind`](../software-engineering/external/100x-engineer/100x-grind/SKILL.md)
+- [`100x-judge`](../software-engineering/external/100x-engineer/100x-judge/SKILL.md)
+- [`100x-mockup`](../software-engineering/external/100x-engineer/100x-mockup/SKILL.md)
+- [`100x-overnight`](../software-engineering/external/100x-engineer/100x-overnight/SKILL.md)
+- [`100x-report`](../software-engineering/external/100x-engineer/100x-report/SKILL.md)
+- [`100x-setup`](../software-engineering/external/100x-engineer/100x-setup/SKILL.md)
+- [`100x-solo`](../software-engineering/external/100x-engineer/100x-solo/SKILL.md)
+- [`100x-status`](../software-engineering/external/100x-engineer/100x-status/SKILL.md)
+- [`100x-wrapup`](../software-engineering/external/100x-engineer/100x-wrapup/SKILL.md)
+- [`prove-it`](../software-engineering/external/100x-engineer/prove-it/SKILL.md)
+- [`unslop-text`](../software-engineering/external/100x-engineer/unslop-text/SKILL.md)
+
+### Research and Documents — Linkly AI
+
+- [`linkly-ai`](../research-and-documents/external/linkly-ai/linkly-ai/SKILL.md)
