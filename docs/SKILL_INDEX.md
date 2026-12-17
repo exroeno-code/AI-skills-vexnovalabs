@@ -2,7 +2,7 @@
 
 All skill packages are grouped by practical domain. Every skill retains its own folder and its supporting files.
 
-**277 skills** are archived: 121 original Claude-oriented packages, 17 EurekaClaw research skills, 43 VEXNOVA-authored skill packages, 25 first-batch external entries, 29 additional external entries, and 42 newly curated external skills.
+**283 skills** are archived: 121 original Claude-oriented packages, 17 EurekaClaw research skills, 43 VEXNOVA-authored skill packages, 25 first-batch external entries, 29 additional external entries, and 48 newly curated external skills.
 
 ## Claude skill archive
 
@@ -304,7 +304,7 @@ These entries preserve upstream `SKILL.md` content and license files. Supporting
 
 ## Curated external skills — December 2026
 
-The following 42 entries are selected imports from the sources documented in [External Skill Imports](EXTERNAL-SKILL-IMPORTS.md). They are grouped by their primary use case.
+The following 48 entries are selected imports from the sources documented in [External Skill Imports](EXTERNAL-SKILL-IMPORTS.md). They are grouped by their primary use case.
 
 - [`mcp-server-builder`](../ai-agent-engineering/external/claude-skills/mcp-server-builder/SKILL.md)
 - [`ai-security`](../ai-security/external/claude-skills/ai-security/SKILL.md)
