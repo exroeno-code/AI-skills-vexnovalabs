@@ -57,10 +57,12 @@ This archive reflects a builder's mindset: learn continuously, organize what wor
 | Claude-oriented skill packages | **121** |
 | EurekaClaw research skills | **17** |
 | VEXNOVA-authored skill packages | **43** |
-| External skill entries | **25** |
-| **Total skill packages and entries** | **206** |
+| Earlier external skill entries | **25** |
+| Additional external skill entries (previous batch) | **29** |
+| New curated external skill entries | **42** |
+| **Total skill packages and entries** | **277** |
 
-The archive is organized by category, with each skill kept in its own folder. The VEXNOVA-authored collection adds 43 portable workflows. A further 25 upstream skill entries from UI UX Pro Max, Cangjie, 100x Engineer, Linkly AI, and Task Observer are preserved with their licenses and source notes. Some require upstream scripts, datasets, or runtimes; see [External Skill Imports](docs/EXTERNAL-SKILL-IMPORTS.md) before activation.
+The archive is organized by category, with each skill kept in its own folder. The VEXNOVA-authored collection adds 43 portable workflows. A further 25 upstream skill entries from UI UX Pro Max, Cangjie, 100x Engineer, Linkly AI, and Task Observer, plus 29 entries from VibeSkills, KiCad Happy, docmd, and agent-rules-books, are preserved with source notes and licenses. This update adds 42 curated entries from Claude-Skills and four projects discovered through GitHub's AI Skills topic. The complete upstream collections are not mirrored; some require external runtimes or supporting files. See [External Skill Imports](docs/EXTERNAL-SKILL-IMPORTS.md) before activation.
 
 ## Start here
 
