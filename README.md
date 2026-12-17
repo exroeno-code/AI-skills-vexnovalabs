@@ -56,9 +56,10 @@ This archive reflects a builder's mindset: learn continuously, organize what wor
 |---|---:|
 | Claude-oriented skill packages | **121** |
 | EurekaClaw research skills | **17** |
-| **Total skill packages** | **138** |
+| VEXNOVA-authored skill packages | **43** |
+| **Total skill packages** | **181** |
 
-The archive is organized by category, with each skill kept in its own folder.
+The archive is organized by category, with each skill kept in its own folder. The VEXNOVA-authored collection adds 43 portable workflows covering agent engineering, AI security, software engineering, DevOps, data systems, product operations, research, and document engineering.
 
 ## Start here
 
@@ -92,14 +93,20 @@ For Manus to follow this repository's guidance consistently, connect the reposit
 ├── docs/
 ├── licenses/
 ├── ai-agents-and-automation/
+├── ai-agent-engineering/
+├── ai-security/
 ├── ai-and-computing/
 ├── business-and-operations/
 ├── data-and-analytics/
+├── data-and-knowledge/
 ├── design-and-media/
 ├── finance-and-trading/
+├── devops-and-infrastructure/
 ├── marketing-and-growth/
 ├── research-and-learning/
+├── research-and-documents/
 ├── software-engineering/
+├── product-and-operations/
 ├── mathematical-foundations/
 ├── proof-methods/
 ├── research-and-writing/
