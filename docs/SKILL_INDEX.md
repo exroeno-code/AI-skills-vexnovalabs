@@ -2,7 +2,7 @@
 
 All skill packages are grouped by practical domain. Every skill retains its own folder and its supporting files.
 
-**206 skills** are archived: 121 Claude-oriented packages, 17 EurekaClaw research skills, 43 VEXNOVA-authored skill packages, and 25 externally sourced skill entries.
+**277 skills** are archived: 121 original Claude-oriented packages, 17 EurekaClaw research skills, 43 VEXNOVA-authored skill packages, 25 first-batch external entries, 29 additional external entries, and 42 newly curated external skills.
 
 ## Claude skill archive
 
@@ -300,3 +300,57 @@ These entries preserve upstream `SKILL.md` content and license files. Supporting
 ### Research and Documents — Linkly AI
 
 - [`linkly-ai`](../research-and-documents/external/linkly-ai/linkly-ai/SKILL.md)
+
+
+## Curated external skills — December 2026
+
+The following 42 entries are selected imports from the sources documented in [External Skill Imports](EXTERNAL-SKILL-IMPORTS.md). They are grouped by their primary use case.
+
+- [`mcp-server-builder`](../ai-agent-engineering/external/claude-skills/mcp-server-builder/SKILL.md)
+- [`ai-security`](../ai-security/external/claude-skills/ai-security/SKILL.md)
+- [`founder-coach`](../business-and-operations/external/claude-skills/founder-coach/SKILL.md)
+- [`brand-strategist`](../marketing-and-growth/external/claude-skills/brand-strategist/SKILL.md)
+- [`code-reviewer`](../software-engineering/external/claude-skills/code-reviewer/SKILL.md)
+- [`tdd-guide`](../software-engineering/external/claude-skills/tdd-guide/SKILL.md)
+- [`bug-diagnosis`](../software-engineering/external/claude-skills/bug-diagnosis/SKILL.md)
+- [`playwright-pro`](../software-engineering/external/claude-skills/playwright-pro/SKILL.md)
+- [`code-review`](../software-engineering/external/mattpocock/code-review/SKILL.md)
+- [`diagnosing-bugs`](../software-engineering/external/mattpocock/diagnosing-bugs/SKILL.md)
+- [`domain-modeling`](../software-engineering/external/mattpocock/domain-modeling/SKILL.md)
+- [`implement-spec`](../software-engineering/external/mattpocock/implement-spec/SKILL.md)
+- [`improve-codebase-architecture`](../software-engineering/external/mattpocock/improve-codebase-architecture/SKILL.md)
+- [`tdd`](../software-engineering/external/mattpocock/tdd/SKILL.md)
+- [`grill-me`](../business-and-operations/external/mattpocock/grill-me/SKILL.md)
+- [`handoff`](../ai-agent-engineering/external/mattpocock/handoff/SKILL.md)
+- [`teach`](../research-and-learning/external/mattpocock/teach/SKILL.md)
+- [`research`](../research-and-documents/external/mattpocock/research/SKILL.md)
+- [`brainstorming`](../research-and-learning/external/superpowers/brainstorming/SKILL.md)
+- [`systematic-debugging`](../software-engineering/external/superpowers/systematic-debugging/SKILL.md)
+- [`test-driven-development`](../software-engineering/external/superpowers/test-driven-development/SKILL.md)
+- [`writing-plans`](../software-engineering/external/superpowers/writing-plans/SKILL.md)
+- [`executing-plans`](../software-engineering/external/superpowers/executing-plans/SKILL.md)
+- [`verification-before-completion`](../software-engineering/external/superpowers/verification-before-completion/SKILL.md)
+- [`dispatching-parallel-agents`](../ai-agent-engineering/external/superpowers/dispatching-parallel-agents/SKILL.md)
+- [`subagent-driven-development`](../ai-agent-engineering/external/superpowers/subagent-driven-development/SKILL.md)
+- [`using-git-worktrees`](../devops-and-infrastructure/external/superpowers/using-git-worktrees/SKILL.md)
+- [`receiving-code-review`](../software-engineering/external/superpowers/receiving-code-review/SKILL.md)
+- [`accessibility-engineering`](../design-and-media/external/addyosmani/accessibility-engineering/SKILL.md)
+- [`api-and-interface-design`](../software-engineering/external/addyosmani/api-and-interface-design/SKILL.md)
+- [`code-review-and-quality`](../software-engineering/external/addyosmani/code-review-and-quality/SKILL.md)
+- [`context-engineering`](../ai-agent-engineering/external/addyosmani/context-engineering/SKILL.md)
+- [`debugging-and-error-recovery`](../software-engineering/external/addyosmani/debugging-and-error-recovery/SKILL.md)
+- [`frontend-ui-engineering`](../software-engineering/external/addyosmani/frontend-ui-engineering/SKILL.md)
+- [`observability-and-instrumentation`](../devops-and-infrastructure/external/addyosmani/observability-and-instrumentation/SKILL.md)
+- [`planning-and-task-breakdown`](../ai-agent-engineering/external/addyosmani/planning-and-task-breakdown/SKILL.md)
+- [`security-and-hardening`](../ai-security/external/addyosmani/security-and-hardening/SKILL.md)
+- [`spec-driven-development`](../software-engineering/external/addyosmani/spec-driven-development/SKILL.md)
+- [`test-driven-development`](../software-engineering/external/addyosmani/test-driven-development/SKILL.md)
+- [`using-agent-skills`](../ai-agent-engineering/external/addyosmani/using-agent-skills/SKILL.md)
+- [`gstack`](../ai-agent-engineering/external/gstack/gstack/SKILL.md)
+- [`autoplan`](../ai-agent-engineering/external/gstack/autoplan/SKILL.md)
+- [`review`](../software-engineering/external/gstack/review/SKILL.md)
+- [`qa`](../software-engineering/external/gstack/qa/SKILL.md)
+- [`ship`](../devops-and-infrastructure/external/gstack/ship/SKILL.md)
+- [`design-review`](../design-and-media/external/gstack/design-review/SKILL.md)
+- [`plan-ceo-review`](../business-and-operations/external/gstack/plan-ceo-review/SKILL.md)
+- [`guard`](../ai-security/external/gstack/guard/SKILL.md)
