@@ -50,7 +50,7 @@ foreach ($target in $targets) {
             continue
         }
         New-Item -ItemType Directory -Path $destinationFolder -Force | Out-Null
-        Copy-Item -LiteralPath $marker.Directory.FullName -Destination $destinationFolder -Recurse -Force
+        Get-ChildItem -LiteralPath $marker.Directory.FullName -Force | Copy-Item -Destination $destinationFolder -Recurse -Force
         $copied++
     }
     Write-Host "[$($target.Name)] Copied $copied skill folder(s) to $root"
