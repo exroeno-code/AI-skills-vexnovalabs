@@ -1,32 +1,82 @@
-# VEXNOVA LABS | AI Skills Archive
+# VEXNOVA LABS — AI Skills Archive
 
-> **A categorized library of reusable AI-agent skills, preserved and organized by VEXNOVA LABS.**
+<p align="center">
+  <strong>VEXNOVA LABS</strong><br />
+  <em>Building systems. Exploring intelligence. Empowering what's next.</em>
+</p>
 
-[Browse the categorized skill index](docs/SKILL_INDEX.md) · [Universal AI policy](docs/AI-SKILLS-POLICY.md) · [Connect AI platforms](docs/AI-ADOPTION.md) · [Archive guide](docs/ARCHIVE_GUIDE.md) · [Contributing](CONTRIBUTING.md)
+<p align="center">
+  A structured, searchable library of reusable skills and workflows for AI agents, developers, researchers, and builders.
+</p>
 
-## Archive overview
+<p align="center">
+  <a href="docs/SKILL_INDEX.md">Browse the Skill Index</a> ·
+  <a href="MANUS.md">Manus Instructions</a> ·
+  <a href="docs/AI-SKILLS-POLICY.md">Skills Policy</a>
+</p>
 
-| Metric | Count |
+---
+
+## About VEXNOVA LABS
+
+**VEXNOVA LABS** is a technology initiative focused on practical software, artificial intelligence, intelligent automation, and systems that help people build and work more effectively.
+
+This repository is part of that mission: bringing useful AI-agent skills into one organized archive so that capable tools and workflows are easier to discover, understand, adapt, and use.
+
+Our approach is straightforward:
+
+- **Build useful systems.** Prioritize practical tools and workflows over hype.
+- **Make knowledge reusable.** Organize skills so they can be found and applied again.
+- **Work responsibly.** Review instructions, dependencies, permissions, and licensing before use.
+- **Keep improving.** Maintain the archive as tools and practices evolve.
+
+## Founded by Enosh Yeswa
+
+**Enosh Yeswa** is the founder of VEXNOVA LABS, building at the intersection of software, AI, and technology.
+
+This archive reflects a builder's mindset: learn continuously, organize what works, and turn knowledge into useful systems.
+
+## Archive at a glance
+
+| Collection | Packages |
 |---|---:|
 | Claude-oriented skill packages | **121** |
 | EurekaClaw research skills | **17** |
-| Total skill packages | **138** |
+| **Total skill packages** | **138** |
 
-## Make your AI use these skills
+The archive is organized by category, with each skill kept in its own folder.
 
-This repository includes shared operating instructions for Claude, ChatGPT, Gemini, Manus, GitHub Copilot, Cursor, and other AI agents. Start with [`docs/AI-ADOPTION.md`](docs/AI-ADOPTION.md), then load the appropriate platform instruction file. The universal policy requires an AI to inspect the index, read relevant skill files, and apply their workflows before substantive work.
+## Start here
 
-**Important:** publishing instructions here does not automatically configure every AI service. Each platform must be given repository access and the relevant instruction file must be loaded into its project/workspace instructions.
+1. **Browse the [categorized skill index](docs/SKILL_INDEX.md)** to find a relevant skill.
+2. **Read the skill's SKILL.md completely** before applying it.
+3. **Inspect supporting resources** such as references, scripts, examples, and evaluation files.
+4. **Check licensing and dependencies** before adapting or redistributing a package.
+5. **Validate the result** in your own environment.
+
+## Using the skills with AI agents
+
+The repository includes instruction files and guidance for AI-assisted workflows. For Manus, start with [MANUS.md](MANUS.md). The shared policy and adoption notes are available here:
+
+- [AI Skills Policy](docs/AI-SKILLS-POLICY.md)
+- [AI Adoption Guide](docs/AI-ADOPTION.md)
+- [Complete Skill Index](docs/SKILL_INDEX.md)
+
+For Manus to follow this repository's guidance consistently, connect the repository to its workspace and add the contents or link of MANUS.md to its persistent project/agent instructions.
+
+**Important:** keeping instructions in a GitHub repository does not automatically configure an AI platform. The platform must have repository access and be instructed to consult the relevant files. If an agent cannot access the repository, it must say so rather than claim it reviewed the skills.
 
 ## Repository structure
 
 ```text
 .
+├── MANUS.md
 ├── AGENTS.md
-├── CLAUDE.md / CHATGPT.md / GEMINI.md / MANUS.md
-├── .github/copilot-instructions.md
-├── .cursor/rules/vexnova-skills.mdc
-├── docs/ and licenses/
+├── CLAUDE.md / CHATGPT.md / GEMINI.md
+├── .github/
+├── .cursor/
+├── docs/
+├── licenses/
 ├── ai-agents-and-automation/
 ├── ai-and-computing/
 ├── business-and-operations/
@@ -34,8 +84,8 @@ This repository includes shared operating instructions for Claude, ChatGPT, Gemi
 ├── design-and-media/
 ├── finance-and-trading/
 ├── marketing-and-growth/
-├── software-engineering/
 ├── research-and-learning/
+├── software-engineering/
 ├── mathematical-foundations/
 ├── proof-methods/
 ├── research-and-writing/
@@ -43,21 +93,29 @@ This repository includes shared operating instructions for Claude, ChatGPT, Gemi
 └── stochastic-processes/
 ```
 
-Each skill has a dedicated folder within its category. Supporting references, scripts, evaluation files, assets, and notices stay alongside their skill. The 17 EurekaClaw skills remain in their existing research categories.
+Each skill has a dedicated folder within its category. Supporting references, scripts, evaluation files, assets, and notices are kept alongside the relevant skill where available.
 
-## Browse and reuse
+## Responsible use
 
-1. Open the [categorized skill index](docs/SKILL_INDEX.md).
-2. Read the selected skill's `SKILL.md`.
-3. Inspect supporting files and dependencies before adapting it.
-4. Check package-specific licensing and attribution before redistribution.
+This repository is an organized source archive, not a universal skill installer. Skills may use platform-specific conventions, require dependencies, or need adaptation. They are not all runtime-tested or guaranteed to be safe.
 
-## Compatibility and safety
+Before using a skill:
 
-This is a source archive, not a universal skill installer. Packages may use platform-specific conventions and may require adaptation. They are not all runtime-tested or guaranteed safe. Inspect instructions, dependencies, and executable scripts before use. Never store credentials or private data in skill files.
+- Review its instructions and source files.
+- Inspect commands and scripts before executing them.
+- Do not expose credentials, tokens, or private data.
+- Follow applicable laws, platform rules, and organizational policies.
+- Respect each package's license, attribution, and redistribution terms.
+- Ask for approval before destructive actions or external side effects.
 
-## About VEXNOVA LABS
+## Contributing and maintenance
 
-**VEXNOVA LABS** explores practical software, AI systems, and intelligent automation.
+Improvements that make the archive clearer, safer, more accurate, and easier to navigate are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for repository contribution guidance.
 
-<p align="center"><strong>VEXNOVA LABS</strong><br /><em>Building systems. Exploring intelligence. Empowering what's next.</em></p>
+---
+
+<p align="center">
+  <strong>VEXNOVA LABS</strong><br />
+  Founded by <strong>Enosh Yeswa</strong><br />
+  <em>Empowering builders through technology.</em>
+</p>
