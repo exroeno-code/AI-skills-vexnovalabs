@@ -11,8 +11,9 @@
 
 <p align="center">
   <a href="docs/SKILL_INDEX.md">Browse the Skill Index</a> ·
-  <a href="MANUS.md">Manus Instructions</a> ·
-  <a href="docs/AI-SKILLS-POLICY.md">Skills Policy</a>
+  <a href="docs/SKILL_USAGE.md">Skill Usage</a> ·
+  <a href="docs/FAQ.md">FAQ</a> ·
+  <a href="MANUS.md">Manus Instructions</a>
 </p>
 
 ---
@@ -21,34 +22,49 @@
 
 **VEXNOVA LABS** is a technology initiative focused on artificial intelligence, software engineering, intelligent automation, trading technology, and practical systems that help people build and work more effectively.
 
-This repository is part of that mission: bringing useful AI-agent skills into one organized archive so that capable tools and workflows are easier to discover, understand, adapt, and use.
+This repository brings useful AI-agent skills into one organized archive so tools and workflows are easier to discover, understand, adapt, and use.
 
-Our approach is straightforward:
+## Start here
 
-- **Build useful systems.** Prioritize practical tools and workflows over hype.
-- **Make knowledge reusable.** Organize skills so they can be found and applied again.
-- **Work responsibly.** Review instructions, dependencies, permissions, and licensing before use.
-- **Keep improving.** Maintain the archive as tools and practices evolve.
+1. Browse the [categorized skill index](docs/SKILL_INDEX.md).
+2. Read [Skill Usage Instructions](docs/SKILL_USAGE.md).
+3. Read each selected `SKILL.md` completely and inspect supporting resources.
+4. Check licensing, dependencies, and safety before adapting or executing anything.
+5. Validate the archive with the tools below.
 
-## Our focus areas
+## Quick start
 
-### Artificial Intelligence & intelligent systems
+**Windows (default local setup):**
+```bat
+installers\windows\install.bat
+```
 
-VEXNOVA LABS explores practical AI: AI agents, model development, machine learning, automation, intelligent workflows, and software that helps people solve real problems. The goal is to move beyond experimentation and build useful, dependable systems.
+This copies skill folders into `.vexnova-skills` in the current directory. To opt into supported agent directories:
+```powershell
+.\installers\windows\install.ps1 -AgentTargets claude,cursor
+```
 
-### Trading, markets & financial technology
+Use `-AgentTargets all` to target Claude Code, Cursor, Codex-style `.agents/skills`, and Gemini CLI-style `.gemini/skills` directories. Run from the project where you want those directories created. Existing skill folders are skipped unless `-Force` is supplied.
 
-VEXNOVA LABS also explores trading and financial technology, including market research, technical and quantitative analysis, trading strategies, risk management, and automation tools. The focus is on research, disciplined decision-making, and building technology that supports analysis—not promises of guaranteed returns.
+**Python utilities (Python 3.9+, standard library only):**
+```bash
+python tools/skill_discovery.py --list
+python tools/skill_search.py "browser automation"
+python tools/skill_validator.py
+python tools/skill_compatibility.py --skill ai-agents-and-automation/browser
+```
 
-### Software & systems engineering
+The utilities do not execute skills, install dependencies, scan for malware, or certify compatibility.
 
-We build and study software, developer tools, web platforms, infrastructure, and connected systems that turn ideas into working products.
+## Agent-ready resources
 
-## Founded by Enosh Yeswa
-
-**Enosh Yeswa** is the founder of VEXNOVA LABS, building at the intersection of AI, trading technology, software, and innovation.
-
-This archive reflects a builder's mindset: learn continuously, organize what works, and turn knowledge into useful systems.
+- [Agent configuration templates](templates/agent-configs/README.md)
+- [Example multi-agent workflow](examples/multi-agent-workflows/research-and-build.md)
+- [Agent utilities](tools/README.md)
+- [FAQ and troubleshooting](docs/FAQ.md)
+- [Contribution guidelines](CONTRIBUTING.md)
+- [Security policy](SECURITY.md)
+- [Changelog](CHANGELOG.md)
 
 ## Archive at a glance
 
@@ -58,79 +74,35 @@ This archive reflects a builder's mindset: learn continuously, organize what wor
 | EurekaClaw research skills | **17** |
 | **Total skill packages** | **138** |
 
-The archive is organized by category, with each skill kept in its own folder.
+The archive is organized by category, with each skill kept in its own folder. Supporting references, scripts, evaluation files, assets, and notices remain alongside the relevant skill where available.
 
-## Start here
+## Using skills with AI agents
 
-1. **Browse the [categorized skill index](docs/SKILL_INDEX.md)** to find a relevant skill.
-2. **Read the skill's SKILL.md completely** before applying it.
-3. **Inspect supporting resources** such as references, scripts, examples, and evaluation files.
-4. **Check licensing and dependencies** before adapting or redistributing a package.
-5. **Validate the result** in your own environment.
+The repository includes platform instruction files and guidance. For Manus, start with [MANUS.md](MANUS.md). Shared adoption guidance is available in [AI Adoption](docs/AI-ADOPTION.md) and the [AI Skills Policy](docs/AI-SKILLS-POLICY.md).
 
-## Using the skills with AI agents
-
-The repository includes instruction files and guidance for AI-assisted workflows. For Manus, start with [MANUS.md](MANUS.md). The shared policy and adoption notes are available here:
-
-- [AI Skills Policy](docs/AI-SKILLS-POLICY.md)
-- [AI Adoption Guide](docs/AI-ADOPTION.md)
-- [Complete Skill Index](docs/SKILL_INDEX.md)
-
-For Manus to follow this repository's guidance consistently, connect the repository to its workspace and add the contents or link of MANUS.md to its persistent project/agent instructions.
-
-**Important:** keeping instructions in a GitHub repository does not automatically configure an AI platform. The platform must have repository access and be instructed to consult the relevant files. If an agent cannot access the repository, it must say so rather than claim it reviewed the skills.
-
-## Repository structure
-
-```text
-.
-├── MANUS.md
-├── AGENTS.md
-├── CLAUDE.md / CHATGPT.md / GEMINI.md
-├── .github/
-├── .cursor/
-├── docs/
-├── licenses/
-├── ai-agents-and-automation/
-├── ai-and-computing/
-├── business-and-operations/
-├── data-and-analytics/
-├── design-and-media/
-├── finance-and-trading/
-├── marketing-and-growth/
-├── research-and-learning/
-├── software-engineering/
-├── mathematical-foundations/
-├── proof-methods/
-├── research-and-writing/
-├── bandit-theory/
-└── stochastic-processes/
-```
-
-Each skill has a dedicated folder within its category. Supporting references, scripts, evaluation files, assets, and notices are kept alongside the relevant skill where available.
+Publishing instructions here does not automatically configure an AI platform. The platform must have repository access and be instructed to consult the relevant files.
 
 ## Responsible use
 
-This repository is an organized source archive, not a universal skill installer. Skills may use platform-specific conventions, require dependencies, or need adaptation. They are not all runtime-tested or guaranteed to be safe.
+This is an organized source archive, not a universal skill runtime. Skills may use platform-specific conventions, require dependencies, or need adaptation. They are not all runtime-tested or guaranteed to be safe.
 
-Before using a skill:
-
-- Review its instructions and source files.
+- Review instructions and source files before use.
 - Inspect commands and scripts before executing them.
-- Do not expose credentials, tokens, or private data.
+- Never expose credentials, tokens, or private data.
 - Follow applicable laws, platform rules, and organizational policies.
-- Respect each package's license, attribution, and redistribution terms.
-- Treat trading and investment research as uncertain; manage risk and never assume returns are guaranteed.
-- Ask for approval before destructive actions or external side effects.
+- Respect package licenses, attribution, and redistribution terms.
+- Require approval before destructive actions or external side effects.
+- Treat financial and trading research as uncertain; returns are never guaranteed.
 
-## Contributing and maintenance
+See [SECURITY.md](SECURITY.md) for the security policy.
 
-Improvements that make the archive clearer, safer, more accurate, and easier to navigate are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for repository contribution guidance.
+## Contributing
+
+Improvements that make the archive clearer, safer, more accurate, and easier to navigate are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) and [FAQ.md](docs/FAQ.md) before opening a pull request.
 
 ---
 
 <p align="center">
   <strong>VEXNOVA LABS</strong><br />
-  Founded by <strong>Enosh Yeswa</strong><br />
   <em>Empowering builders through technology.</em>
 </p>
