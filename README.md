@@ -37,6 +37,12 @@ The original extracted packages are preserved under [`claude-skills-backup/`](cl
 
 See the [full repository guide](docs/ARCHIVE_GUIDE.md) for preservation rules and navigation details.
 
+## EurekaClaw seed skills
+
+A second, separately maintained collection contains **17 research-focused seed skills** from [EurekaClaw/seed_skills](https://github.com/EurekaClaw/seed_skills). The original skill folder structure and `SKILL.md` files are preserved under [`seed-skills/`](seed-skills/), alongside the upstream Apache-2.0 license and README. These skills cover mathematical reasoning, bandit theory, research workflows, empirical validation, and academic writing. They are preserved as a source collection, not represented as adapted or runtime-tested for every agent platform.
+
+Browse the [EurekaClaw seed skill catalog](seed-skills/README.md) or inspect the [upstream repository](https://github.com/EurekaClaw/seed_skills).
+
 ## How to browse
 
 1. Open the [alphabetical skill index](docs/SKILL_INDEX.md).

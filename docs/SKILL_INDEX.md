@@ -127,3 +127,26 @@ Browse the archived skill packages alphabetically. Each entry links to its origi
 - [`deploy-to-vercel`](../claude-skills-backup/deploy-to-vercel/SKILL.md)
 - [`design-system`](../claude-skills-backup/design-system/SKILL.md)
 - [`design`](../claude-skills-backup/design/SKILL.md)
+
+
+## EurekaClaw seed skills (17)
+
+Source: [EurekaClaw/seed_skills](https://github.com/EurekaClaw/seed_skills) · License: Apache-2.0 · Preserved under `seed-skills/`.
+
+- [`compactness_argument`](../seed-skills/compactness_argument/SKILL.md)
+- [`complexity_template`](../seed-skills/complexity_template/SKILL.md)
+- [`concentration_inequalities`](../seed-skills/concentration_inequalities/SKILL.md)
+- [`contradiction_proof`](../seed-skills/contradiction_proof/SKILL.md)
+- [`eluder_dimension`](../seed-skills/eluder_dimension/SKILL.md)
+- [`empirical_validation`](../seed-skills/empirical_validation/SKILL.md)
+- [`fundamental_inequalities`](../seed-skills/fundamental_inequalities/SKILL.md)
+- [`hypothesis_gen`](../seed-skills/hypothesis_gen/SKILL.md)
+- [`induction_strategy`](../seed-skills/induction_strategy/SKILL.md)
+- [`latex_algorithm_and_syntax`](../seed-skills/latex_algorithm_and_syntax/SKILL.md)
+- [`literature_decomp`](../seed-skills/literature_decomp/SKILL.md)
+- [`nonlinear_dueling_bandits_general_function_approximation`](../seed-skills/nonlinear_dueling_bandits_general_function_approximation/SKILL.md)
+- [`overdamped_langevin_convergence`](../seed-skills/overdamped_langevin_convergence/SKILL.md)
+- [`paper_structure`](../seed-skills/paper_structure/SKILL.md)
+- [`regularized_bandit_fast_rates`](../seed-skills/regularized_bandit_fast_rates/SKILL.md)
+- [`rigorous_proof_citation_discipline`](../seed-skills/rigorous_proof_citation_discipline/SKILL.md)
+- [`underdamped_langevin_convergence`](../seed-skills/underdamped_langevin_convergence/SKILL.md)
