@@ -57,9 +57,10 @@ This archive reflects a builder's mindset: learn continuously, organize what wor
 | Claude-oriented skill packages | **121** |
 | EurekaClaw research skills | **17** |
 | VEXNOVA-authored skill packages | **43** |
-| **Total skill packages** | **181** |
+| External skill entries | **25** |
+| **Total skill packages and entries** | **206** |
 
-The archive is organized by category, with each skill kept in its own folder. The VEXNOVA-authored collection adds 43 portable workflows covering agent engineering, AI security, software engineering, DevOps, data systems, product operations, research, and document engineering.
+The archive is organized by category, with each skill kept in its own folder. The VEXNOVA-authored collection adds 43 portable workflows. A further 25 upstream skill entries from UI UX Pro Max, Cangjie, 100x Engineer, Linkly AI, and Task Observer are preserved with their licenses and source notes. Some require upstream scripts, datasets, or runtimes; see [External Skill Imports](docs/EXTERNAL-SKILL-IMPORTS.md) before activation.
 
 ## Start here
 
@@ -74,6 +75,7 @@ The archive is organized by category, with each skill kept in its own folder. Th
 The repository includes instruction files and guidance for AI-assisted workflows. For Manus, start with [MANUS.md](MANUS.md). The shared policy and adoption notes are available here:
 
 - [AI Skills Policy](docs/AI-SKILLS-POLICY.md)
+- [External Skill Imports](docs/EXTERNAL-SKILL-IMPORTS.md)
 - [AI Adoption Guide](docs/AI-ADOPTION.md)
 - [Complete Skill Index](docs/SKILL_INDEX.md)
 
