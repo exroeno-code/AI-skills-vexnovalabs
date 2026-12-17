@@ -2,7 +2,7 @@
 
 All skill packages are grouped by practical domain. Every skill retains its own folder and its supporting files.
 
-**138 skills** are archived: 121 Claude-oriented packages and 17 EurekaClaw research skills.
+**181 skills** are archived: 121 Claude-oriented packages, 17 EurekaClaw research skills, and 43 VEXNOVA-authored skill packages.
 
 ## Claude skill archive
 
@@ -189,3 +189,72 @@ Source: [EurekaClaw/seed_skills](https://github.com/EurekaClaw/seed_skills) · L
 
 - [`overdamped_langevin_convergence`](../stochastic-processes/overdamped_langevin_convergence/SKILL.md)
 - [`underdamped_langevin_convergence`](../stochastic-processes/underdamped_langevin_convergence/SKILL.md)
+
+
+## VEXNOVA-authored skill collection
+
+These 43 original workflow packages extend the archive's coverage. They are portable guidance, not preconfigured platform integrations; adapt and test them against each project and runtime.
+
+### AI Agent Engineering
+
+- [`agent-orchestration`](../ai-agent-engineering/agent-orchestration/SKILL.md) — Design multi-agent roles, routing, state, budgets, retries, and recovery.
+- [`mcp-server-development`](../ai-agent-engineering/mcp-server-development/SKILL.md) — Build secure MCP servers and clients with typed tools and resources.
+- [`agent-evaluation`](../ai-agent-engineering/agent-evaluation/SKILL.md) — Evaluate task success, tool use, safety, latency, and cost.
+- [`agent-observability`](../ai-agent-engineering/agent-observability/SKILL.md) — Instrument agent runs with traces, logs, metrics, and alerts.
+- [`agent-memory-engineering`](../ai-agent-engineering/agent-memory-engineering/SKILL.md) — Design scoped memory with provenance, retrieval, expiry, and user controls.
+- [`human-in-the-loop`](../ai-agent-engineering/human-in-the-loop/SKILL.md) — Add approval gates, review queues, escalation, and reversible actions.
+
+### AI Security
+
+- [`agent-security-audit`](../ai-security/agent-security-audit/SKILL.md) — Threat-model and audit agent systems and their tools and data flows.
+- [`prompt-injection-defense`](../ai-security/prompt-injection-defense/SKILL.md) — Defend against direct and indirect prompt injection.
+- [`tool-permission-security`](../ai-security/tool-permission-security/SKILL.md) — Enforce least privilege and auditable tool permissions.
+- [`agent-memory-security`](../ai-security/agent-memory-security/SKILL.md) — Protect memory from poisoning, leakage, and unauthorized access.
+- [`skill-supply-chain-security`](../ai-security/skill-supply-chain-security/SKILL.md) — Audit skill provenance, code, dependencies, licenses, and update paths.
+- [`agent-red-teaming`](../ai-security/agent-red-teaming/SKILL.md) — Run authorized adversarial tests against agent boundaries.
+
+### Software Engineering
+
+- [`fullstack-development`](../software-engineering/fullstack-development/SKILL.md) — Plan and build maintainable full-stack applications.
+- [`automated-testing`](../software-engineering/automated-testing/SKILL.md) — Build layered, deterministic automated test suites.
+- [`playwright-automation`](../software-engineering/playwright-automation/SKILL.md) — Create robust Playwright browser automation and E2E tests.
+- [`api-design`](../software-engineering/api-design/SKILL.md) — Design secure, versioned APIs and clear contracts.
+- [`database-engineering`](../software-engineering/database-engineering/SKILL.md) — Model, migrate, secure, and tune databases.
+- [`debugging-and-root-cause`](../software-engineering/debugging-and-root-cause/SKILL.md) — Reproduce defects and identify evidence-backed root causes.
+- [`code-quality-and-refactoring`](../software-engineering/code-quality-and-refactoring/SKILL.md) — Refactor safely and improve maintainability.
+
+### DevOps and Infrastructure
+
+- [`docker-containerization`](../devops-and-infrastructure/docker-containerization/SKILL.md) — Build secure, reproducible application containers.
+- [`github-actions-cicd`](../devops-and-infrastructure/github-actions-cicd/SKILL.md) — Create secure GitHub Actions CI/CD workflows.
+- [`cloud-deployment-engineering`](../devops-and-infrastructure/cloud-deployment-engineering/SKILL.md) — Plan reliable cloud deployments and rollback.
+- [`production-monitoring`](../devops-and-infrastructure/production-monitoring/SKILL.md) — Define SLIs/SLOs, alerts, dashboards, and incident response.
+- [`infrastructure-as-code`](../devops-and-infrastructure/infrastructure-as-code/SKILL.md) — Manage infrastructure declaratively with review and drift control.
+- [`secrets-and-configuration`](../devops-and-infrastructure/secrets-and-configuration/SKILL.md) — Manage secrets and environment configuration safely.
+
+### Data and Knowledge
+
+- [`rag-engineering`](../data-and-knowledge/rag-engineering/SKILL.md) — Build grounded retrieval-augmented generation pipelines.
+- [`vector-database-engineering`](../data-and-knowledge/vector-database-engineering/SKILL.md) — Select and operate vector stores and semantic indexes.
+- [`rag-evaluation`](../data-and-knowledge/rag-evaluation/SKILL.md) — Measure retrieval, grounding, citations, and answer quality.
+- [`data-engineering-pipelines`](../data-and-knowledge/data-engineering-pipelines/SKILL.md) — Build observable, restartable data pipelines.
+- [`knowledge-graph-engineering`](../data-and-knowledge/knowledge-graph-engineering/SKILL.md) — Model entities and relationships with provenance.
+
+### Product and Operations
+
+- [`product-management`](../product-and-operations/product-management/SKILL.md) — Turn customer problems into outcomes and roadmaps.
+- [`prd-and-spec-writing`](../product-and-operations/prd-and-spec-writing/SKILL.md) — Write actionable product requirements and technical specifications.
+- [`project-management`](../product-and-operations/project-management/SKILL.md) — Track milestones, owners, dependencies, risks, and decisions.
+- [`saas-business-operations`](../product-and-operations/saas-business-operations/SKILL.md) — Manage SaaS lifecycle metrics and operational workflows.
+- [`customer-support-automation`](../product-and-operations/customer-support-automation/SKILL.md) — Automate grounded support with safe escalation.
+- [`business-financial-modeling`](../product-and-operations/business-financial-modeling/SKILL.md) — Build transparent financial models and scenarios.
+
+### Research and Documents
+
+- [`deep-web-research`](../research-and-documents/deep-web-research/SKILL.md) — Conduct structured research with source cross-checking.
+- [`fact-checking-and-citation`](../research-and-documents/fact-checking-and-citation/SKILL.md) — Verify atomic claims and produce traceable citations.
+- [`technical-documentation`](../research-and-documents/technical-documentation/SKILL.md) — Create developer docs, architecture records, and runbooks.
+- [`word-document-engineering`](../research-and-documents/word-document-engineering/SKILL.md) — Create and validate structured DOCX documents.
+- [`spreadsheet-engineering`](../research-and-documents/spreadsheet-engineering/SKILL.md) — Build auditable spreadsheets with formula validation.
+- [`presentation-engineering`](../research-and-documents/presentation-engineering/SKILL.md) — Create evidence-led, audience-focused slide decks.
+- [`pdf-document-engineering`](../research-and-documents/pdf-document-engineering/SKILL.md) — Generate and inspect accessible, reliable PDFs.
