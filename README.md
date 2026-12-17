@@ -27,7 +27,15 @@ The original extracted packages are preserved under [`claude-skills-backup/`](cl
 ├── CONTRIBUTING.md
 ├── docs/
 │   ├── ARCHIVE_GUIDE.md
-│   └── SKILL_INDEX.md
+│   ├── SKILL_INDEX.md
+│   └── sources/
+├── licenses/
+│   └── EurekaClaw-seed-skills/
+├── mathematical-foundations/
+├── proof-methods/
+├── research-and-writing/
+├── bandit-theory/
+├── stochastic-processes/
 └── claude-skills-backup/
     ├── ab-testing/
     ├── academy-guide/
@@ -39,9 +47,9 @@ See the [full repository guide](docs/ARCHIVE_GUIDE.md) for preservation rules an
 
 ## EurekaClaw seed skills
 
-A second, separately maintained collection contains **17 research-focused seed skills** from [EurekaClaw/seed_skills](https://github.com/EurekaClaw/seed_skills). The original skill folder structure and `SKILL.md` files are preserved under [`seed-skills/`](seed-skills/), alongside the upstream Apache-2.0 license and README. These skills cover mathematical reasoning, bandit theory, research workflows, empirical validation, and academic writing. They are preserved as a source collection, not represented as adapted or runtime-tested for every agent platform.
+The **17 research-focused EurekaClaw skills** are organized directly into five top-level categories instead of being nested in one collection folder: `mathematical-foundations/`, `proof-methods/`, `research-and-writing/`, `bandit-theory/`, and `stochastic-processes/`. Each skill has its own folder inside its category. The upstream Apache-2.0 license is preserved in [licenses/EurekaClaw-seed-skills/](licenses/EurekaClaw-seed-skills/), and the original README is retained in [docs/sources/](docs/sources/EurekaClaw-seed-skills-README.md).
 
-Browse the [EurekaClaw seed skill catalog](seed-skills/README.md) or inspect the [upstream repository](https://github.com/EurekaClaw/seed_skills).
+Browse the [categorized skill index](docs/SKILL_INDEX.md) or inspect the [upstream repository](https://github.com/EurekaClaw/seed_skills). These are preserved source skills, not represented as adapted or runtime-tested for every agent platform.
 
 ## How to browse
 
