@@ -131,22 +131,36 @@ Browse the archived skill packages alphabetically. Each entry links to its origi
 
 ## EurekaClaw seed skills (17)
 
-Source: [EurekaClaw/seed_skills](https://github.com/EurekaClaw/seed_skills) · License: Apache-2.0 · Preserved under `seed-skills/`.
+Source: [EurekaClaw/seed_skills](https://github.com/EurekaClaw/seed_skills) · License: [Apache-2.0](../licenses/EurekaClaw-seed-skills/LICENSE) · Original upstream README: [source copy](sources/EurekaClaw-seed-skills-README.md).
 
-- [`compactness_argument`](../seed-skills/compactness_argument/SKILL.md)
-- [`complexity_template`](../seed-skills/complexity_template/SKILL.md)
-- [`concentration_inequalities`](../seed-skills/concentration_inequalities/SKILL.md)
-- [`contradiction_proof`](../seed-skills/contradiction_proof/SKILL.md)
-- [`eluder_dimension`](../seed-skills/eluder_dimension/SKILL.md)
-- [`empirical_validation`](../seed-skills/empirical_validation/SKILL.md)
-- [`fundamental_inequalities`](../seed-skills/fundamental_inequalities/SKILL.md)
-- [`hypothesis_gen`](../seed-skills/hypothesis_gen/SKILL.md)
-- [`induction_strategy`](../seed-skills/induction_strategy/SKILL.md)
-- [`latex_algorithm_and_syntax`](../seed-skills/latex_algorithm_and_syntax/SKILL.md)
-- [`literature_decomp`](../seed-skills/literature_decomp/SKILL.md)
-- [`nonlinear_dueling_bandits_general_function_approximation`](../seed-skills/nonlinear_dueling_bandits_general_function_approximation/SKILL.md)
-- [`overdamped_langevin_convergence`](../seed-skills/overdamped_langevin_convergence/SKILL.md)
-- [`paper_structure`](../seed-skills/paper_structure/SKILL.md)
-- [`regularized_bandit_fast_rates`](../seed-skills/regularized_bandit_fast_rates/SKILL.md)
-- [`rigorous_proof_citation_discipline`](../seed-skills/rigorous_proof_citation_discipline/SKILL.md)
-- [`underdamped_langevin_convergence`](../seed-skills/underdamped_langevin_convergence/SKILL.md)
+### Mathematical Foundations
+
+- [`complexity_template`](../mathematical-foundations/complexity_template/SKILL.md)
+- [`concentration_inequalities`](../mathematical-foundations/concentration_inequalities/SKILL.md)
+- [`eluder_dimension`](../mathematical-foundations/eluder_dimension/SKILL.md)
+- [`fundamental_inequalities`](../mathematical-foundations/fundamental_inequalities/SKILL.md)
+
+### Proof Methods
+
+- [`compactness_argument`](../proof-methods/compactness_argument/SKILL.md)
+- [`contradiction_proof`](../proof-methods/contradiction_proof/SKILL.md)
+- [`induction_strategy`](../proof-methods/induction_strategy/SKILL.md)
+- [`rigorous_proof_citation_discipline`](../proof-methods/rigorous_proof_citation_discipline/SKILL.md)
+
+### Research & Writing
+
+- [`empirical_validation`](../research-and-writing/empirical_validation/SKILL.md)
+- [`hypothesis_gen`](../research-and-writing/hypothesis_gen/SKILL.md)
+- [`latex_algorithm_and_syntax`](../research-and-writing/latex_algorithm_and_syntax/SKILL.md)
+- [`literature_decomp`](../research-and-writing/literature_decomp/SKILL.md)
+- [`paper_structure`](../research-and-writing/paper_structure/SKILL.md)
+
+### Bandit Theory
+
+- [`nonlinear_dueling_bandits_general_function_approximation`](../bandit-theory/nonlinear_dueling_bandits_general_function_approximation/SKILL.md)
+- [`regularized_bandit_fast_rates`](../bandit-theory/regularized_bandit_fast_rates/SKILL.md)
+
+### Stochastic Processes
+
+- [`overdamped_langevin_convergence`](../stochastic-processes/overdamped_langevin_convergence/SKILL.md)
+- [`underdamped_langevin_convergence`](../stochastic-processes/underdamped_langevin_convergence/SKILL.md)
