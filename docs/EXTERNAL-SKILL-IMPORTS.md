@@ -46,9 +46,9 @@ Before activating any imported package, inspect the complete upstream distributi
 | Source | Imported entries | License | Scope |
 |---|---:|---|---|
 | Claude-Skills by Amin Borghei | 8 | MIT + Commons Clause | Selected engineering, security, MCP, founder, and brand skills |
-| Matt Pocock skills | 8 | MIT | Selected engineering and productivity workflows |
+| Matt Pocock skills | 12 | MIT | Selected engineering and productivity workflows |
 | obra/superpowers | 8 | MIT | Selected planning, debugging, testing, and agent-delegation workflows |
-| Addy Osmani agent-skills | 10 | MIT | Selected production engineering, frontend, security, and agent workflows |
+| Addy Osmani agent-skills | 12 | MIT | Selected production engineering, frontend, security, and agent workflows |
 | garrytan/gstack | 8 | MIT | Selected planning, review, QA, shipping, design, and guardrail workflows |
 
 The four GitHub-topic selections were discovered through [GitHub's AI Skills topic](https://github.com/topics/ai-skills). That topic page is a changing discovery list, not a single licensed package. This archive imported a focused selection from four repositories rather than copying every repository listed there. At the time inspected, the topic page displayed hundreds of repositories; not every entry is relevant, maintained, licensed for redistribution, or a standalone skill.
@@ -63,9 +63,9 @@ The upstream license is **MIT + Commons Clause**, not plain MIT. The Commons Cla
 
 ### GitHub AI Skills topic selections
 
-- **Matt Pocock skills:** 8 selected files. Upstream: https://github.com/mattpocock/skills. MIT license preserved beside the imported files. The full repository contains additional skills and resources not copied here.
+- **Matt Pocock skills:** 12 selected files. Upstream: https://github.com/mattpocock/skills. MIT license preserved beside the imported files. The full repository contains additional skills and resources not copied here.
 - **Superpowers:** 8 selected files. Upstream: https://github.com/obra/superpowers. MIT license preserved. The full framework, installer, and other skills are not mirrored.
-- **Addy Osmani agent-skills:** 10 selected files. Upstream: https://github.com/addyosmani/agent-skills. MIT license preserved. The complete upstream collection and supporting resources are not mirrored.
+- **Addy Osmani agent-skills:** 12 selected files. Upstream: https://github.com/addyosmani/agent-skills. MIT license preserved. The complete upstream collection and supporting resources are not mirrored.
 - **gstack:** 8 selected files. Upstream: https://github.com/garrytan/gstack. MIT license preserved. Its supporting runtime, commands, browser integration, and other repository assets are not included; these skill files alone do not install gstack.
 
 ### Earlier additions carried into this repository
