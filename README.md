@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  A structured, searchable library of reusable skills and workflows for AI agents, developers, researchers, and builders.
+  A structured, searchable library of reusable skills and workflows for AI agents, developers, researchers, traders, and builders.
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 
 ## About VEXNOVA LABS
 
-**VEXNOVA LABS** is a technology initiative focused on practical software, artificial intelligence, intelligent automation, and systems that help people build and work more effectively.
+**VEXNOVA LABS** is a technology initiative focused on artificial intelligence, software engineering, intelligent automation, trading technology, and practical systems that help people build and work more effectively.
 
 This repository is part of that mission: bringing useful AI-agent skills into one organized archive so that capable tools and workflows are easier to discover, understand, adapt, and use.
 
@@ -30,9 +30,23 @@ Our approach is straightforward:
 - **Work responsibly.** Review instructions, dependencies, permissions, and licensing before use.
 - **Keep improving.** Maintain the archive as tools and practices evolve.
 
+## Our focus areas
+
+### Artificial Intelligence & intelligent systems
+
+VEXNOVA LABS explores practical AI: AI agents, model development, machine learning, automation, intelligent workflows, and software that helps people solve real problems. The goal is to move beyond experimentation and build useful, dependable systems.
+
+### Trading, markets & financial technology
+
+VEXNOVA LABS also explores trading and financial technology, including market research, technical and quantitative analysis, trading strategies, risk management, and automation tools. The focus is on research, disciplined decision-making, and building technology that supports analysis—not promises of guaranteed returns.
+
+### Software & systems engineering
+
+We build and study software, developer tools, web platforms, infrastructure, and connected systems that turn ideas into working products.
+
 ## Founded by Enosh Yeswa
 
-**Enosh Yeswa** is the founder of VEXNOVA LABS, building at the intersection of software, AI, and technology.
+**Enosh Yeswa** is the founder of VEXNOVA LABS, building at the intersection of AI, trading technology, software, and innovation.
 
 This archive reflects a builder's mindset: learn continuously, organize what works, and turn knowledge into useful systems.
 
@@ -106,6 +120,7 @@ Before using a skill:
 - Do not expose credentials, tokens, or private data.
 - Follow applicable laws, platform rules, and organizational policies.
 - Respect each package's license, attribution, and redistribution terms.
+- Treat trading and investment research as uncertain; manage risk and never assume returns are guaranteed.
 - Ask for approval before destructive actions or external side effects.
 
 ## Contributing and maintenance
