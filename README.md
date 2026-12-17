@@ -1,25 +1,73 @@
-# Vexnova Labs — AI Skills 
+# VEXNOVA LABS | AI Skills Archive
 
-**A curated archive of reusable AI skill files, maintained by Vexnova Labs.**
+> **A curated library of reusable AI-agent skills, preserved and organized by VEXNOVA LABS.**
 
-This repository preserves the files extracted from an uploaded Claude skills backup. It is intended for browsing, backup, and future compatibility work. The skills are stored in their original archive structure; they have not been converted into Manus skill packages or individually tested in Manus.
+This repository is a structured archive of skill packages collected for research, reference, evaluation, and future adaptation across AI-agent workflows.
 
-## What’s here
+[Browse the skill index](docs/SKILL_INDEX.md) · [Read the archive guide](docs/ARCHIVE_GUIDE.md) · [Contributing](CONTRIBUTING.md)
 
-- **121 skill folders**, each containing a top-level `SKILL.md`
-- **1,649 files** extracted from the source ZIP, including skill instructions and bundled references, scripts, and assets
-- The original extracted tree under [`claude-skills-backup/`](claude-skills-backup/)
+---
 
-The ZIP itself is not included.
+## Archive overview
 
-## Compatibility and use
+| Metric | Current archive |
+|---|---:|
+| Skill packages | **121** |
+| Extracted archive files | **1,649** |
+| Main instruction file | `SKILL.md` |
+| Original archive location | `claude-skills-backup/` |
 
-These are Claude-format skill files. Some may contain Claude-specific tool instructions and may need adaptation before use with Manus or another agent platform. A `SKILL.md` being present does not mean that the skill is compatible, tested, or installed in any platform’s skill library. Treat bundled scripts and executable files as untrusted until reviewed; they were not run as part of creating this archive.
+The original extracted packages are preserved under [`claude-skills-backup/`](claude-skills-backup/). Supporting references, scripts, evaluation files, assets, and notices remain inside their respective skill folders.
 
-## About Vexnova Labs
+## Repository structure
 
-Vexnova Labs maintains this archive as a working resource for exploring and adapting AI skills. This repository does not claim authorship of every included skill. Original notices, licenses, and attribution files are preserved where they were present in the source archive.
+```text
+.
+├── README.md
+├── CONTRIBUTING.md
+├── docs/
+│   ├── ARCHIVE_GUIDE.md
+│   └── SKILL_INDEX.md
+└── claude-skills-backup/
+    ├── ab-testing/
+    ├── academy-guide/
+    ├── accelerated-computing-cudf/
+    └── ...  (121 skill packages)
+```
 
-## Repository status
+See the [full repository guide](docs/ARCHIVE_GUIDE.md) for preservation rules and navigation details.
 
-This is an archival copy, not a maintained compatibility layer. No conversion, security audit, or runtime test of all included skills is implied.
+## How to browse
+
+1. Open the [alphabetical skill index](docs/SKILL_INDEX.md).
+2. Select a skill to open its `SKILL.md`.
+3. Review any bundled `references/`, `scripts/`, `assets/`, or evaluation files in that same folder.
+4. Check the package's license and notices before reuse or redistribution.
+
+## Compatibility and safety
+
+This repository preserves source packages; it is **not a universal skill installer**.
+
+- The archived packages use Claude-oriented skill conventions.
+- They have not all been converted to Manus or another platform's skill format.
+- No claim is made that every package is compatible, secure, or runtime-tested.
+- Review tool instructions, dependencies, and scripts before using a package.
+- Treat executable content as untrusted until inspected.
+- Never place API keys, tokens, passwords, or private data in skill files.
+
+## Source integrity and attribution
+
+VEXNOVA LABS does not claim authorship of every archived skill. Original license files, notices, and attribution are retained where they were included in the source material. Check the individual package before reuse; the presence of a file in this archive does not grant additional redistribution rights.
+
+## About VEXNOVA LABS
+
+**VEXNOVA LABS** is an independent technology initiative exploring practical software, AI systems, and intelligent automation.
+
+This archive supports that work by keeping useful agent-skill resources organized and accessible.
+
+---
+
+<p align="center">
+  <strong>VEXNOVA LABS</strong><br />
+  <em>Building systems. Exploring intelligence. Empowering what's next.</em>
+</p>
