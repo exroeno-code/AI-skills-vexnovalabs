@@ -2,7 +2,7 @@
 
 > **A categorized library of reusable AI-agent skills, preserved and organized by VEXNOVA LABS.**
 
-[Browse the categorized skill index](docs/SKILL_INDEX.md) · [Archive guide](docs/ARCHIVE_GUIDE.md) · [Contributing](CONTRIBUTING.md)
+[Browse the categorized skill index](docs/SKILL_INDEX.md) · [Universal AI policy](docs/AI-SKILLS-POLICY.md) · [Connect AI platforms](docs/AI-ADOPTION.md) · [Archive guide](docs/ARCHIVE_GUIDE.md) · [Contributing](CONTRIBUTING.md)
 
 ## Archive overview
 
@@ -12,10 +12,20 @@
 | EurekaClaw research skills | **17** |
 | Total skill packages | **138** |
 
+## Make your AI use these skills
+
+This repository includes shared operating instructions for Claude, ChatGPT, Gemini, Manus, GitHub Copilot, Cursor, and other AI agents. Start with [`docs/AI-ADOPTION.md`](docs/AI-ADOPTION.md), then load the appropriate platform instruction file. The universal policy requires an AI to inspect the index, read relevant skill files, and apply their workflows before substantive work.
+
+**Important:** publishing instructions here does not automatically configure every AI service. Each platform must be given repository access and the relevant instruction file must be loaded into its project/workspace instructions.
+
 ## Repository structure
 
 ```text
 .
+├── AGENTS.md
+├── CLAUDE.md / CHATGPT.md / GEMINI.md / MANUS.md
+├── .github/copilot-instructions.md
+├── .cursor/rules/vexnova-skills.mdc
 ├── docs/ and licenses/
 ├── ai-agents-and-automation/
 ├── ai-and-computing/
