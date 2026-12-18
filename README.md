@@ -65,6 +65,8 @@ This archive reflects a builder's mindset: learn continuously, organize what wor
 
 The archive is organized by category, with each skill kept in its own folder. The VEXNOVA-authored collection adds 43 portable workflows. A further 25 upstream skill entries from UI UX Pro Max, Cangjie, 100x Engineer, Linkly AI, and Task Observer, plus 29 entries from VibeSkills, KiCad Happy, docmd, and agent-rules-books, are preserved with source notes and licenses. This update adds 48 curated entries from Claude-Skills and four projects discovered through GitHub's AI Skills topic. The complete upstream collections are not mirrored; some require external runtimes or supporting files. See [External Skill Imports](docs/EXTERNAL-SKILL-IMPORTS.md) before activation.
 
+**Current repository check:** `284` `SKILL.md` packages are present and all `284` indexed skill links resolve in `docs/SKILL_INDEX.md`. Re-run the repository validator after future archive changes.
+
 ## Start here
 
 1. **Browse the [categorized skill index](docs/SKILL_INDEX.md)** to find a relevant skill.
