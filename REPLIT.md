@@ -19,3 +19,8 @@ Load this file in the relevant Replit project instructions/context. It does not 
 
 - Use Agent plans, tests, checkpoints, and rollback as aids—not as proof of correctness or as substitutes for independent tests, backups outside a single checkpoint, secret isolation, and code review.
 - Review every changed file and diff, independently run task-appropriate checks, and require explicit approval before production-impacting actions.
+
+
+## Additional mandatory guardrails
+
+Before substantive VEXNOVA work, also read the complete `docs/VEXNOVA-AGENT-GUARDRAILS.md` and apply its platform-specific and production-readiness checks.
