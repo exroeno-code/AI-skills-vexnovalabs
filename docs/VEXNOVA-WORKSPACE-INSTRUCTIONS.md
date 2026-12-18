@@ -27,7 +27,7 @@ When quoting archive size, count `SKILL.md` links in `docs/SKILL_INDEX.md`, comp
 Before substantive work or a task-specific answer:
 
 1. Read this workspace instruction document.
-2. Read `MANUS.md` (when Manus-specific procedures apply), `docs/AI-SKILLS-POLICY.md`, and `docs/SKILL_INDEX.md`.
+2. Read `README.md`, `docs/AI-SKILLS-POLICY.md`, and `docs/SKILL_INDEX.md`, plus the applicable platform adapter (`MANUS.md`, `CHATGPT.md`, `CLAUDE.md`, `GEMINI.md`, `AGENTS.md`, or the relevant coding-agent rule).
 3. Search the complete skill index for every relevant skill, including general workflow and specialist skills.
 4. Read each selected `SKILL.md` completely.
 5. Inspect referenced scripts, templates, examples, checklists, licenses, and supporting resources as needed.
