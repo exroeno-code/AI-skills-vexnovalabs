@@ -18,3 +18,8 @@ Load this file in the relevant Lovable project's knowledge/instructions area. It
 ## External-hosting handoff gate
 
 - If the project is moved outside Lovable's managed environment, document and verify ownership of CI/CD, environment variables, redirects, data/schema migration, monitoring/logging, security, availability, backups, and rollback in the destination environment before treating the migration as complete.
+
+
+## Additional mandatory guardrails
+
+Before substantive VEXNOVA work, also read the complete `docs/VEXNOVA-AGENT-GUARDRAILS.md` and apply its platform-specific and production-readiness checks.
