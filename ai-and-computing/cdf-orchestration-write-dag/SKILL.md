@@ -1,7 +1,14 @@
 ---
 name: cdf-orchestration-write-dag
-description: Use when a user describes a custom CDF Orchestration pipeline — a specific ordered combination of stages such as augmentation only, auto-labeling only, detection+captioning only, or image attribute augmentation without full auto-labeling — that no existing DAG in airflow/dags/workflows/ covers, and asks for a new Kubernetes DAG. Also use to check that a generated or existing DAG's model/container/prompt choices match an external spec document (e.g. a CDF `launchable.md`). Not for requests that an existing DAG already covers, including payload-only changes such as different inputs, endpoints, models, or variant counts — route those to the matching workflow skill, unless the user still wants a separate DAG after being pointed to it.
-version: "1.0.1"
+description: Use when a user describes a custom CDF Orchestration pipeline — a specific
+  ordered combination of stages such as augmentation only, auto-labeling only, detection+captioning
+  only, or image attribute augmentation without full auto-labeling — that no existing
+  DAG in airflow/dags/workflows/ covers, and asks for a new Kubernetes DAG. Also use
+  to check that a generated or existing DAG's model/container/prompt choices match
+  an external spec document (e.g. a CDF `launchable.md`). Not for requests that an
+  existing DAG already covers, including payload-only changes such as different inputs,
+  endpoints, models, or variant counts — route those to the matching workflow skill,
+  unless the user still wants a separate DAG after being pointed to it.
 license: CC-BY-4.0 AND Apache-2.0
 metadata:
   owner: NVIDIA
@@ -10,10 +17,12 @@ metadata:
   reviewed: '2026-10-08'
   author: NVIDIA
   tags:
-    - physical-ai
-    - cdf-orchestration
-    - airflow
-    - dag
+  - physical-ai
+  - cdf-orchestration
+  - airflow
+  - dag
+  legacy_frontmatter:
+    version: 1.0.1
 ---
 
 # Write DAG

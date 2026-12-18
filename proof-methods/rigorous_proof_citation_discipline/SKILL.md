@@ -1,27 +1,28 @@
 ---
-agent_roles:
-- writer
-created_at: '2026-03-20T06:30:46.018424'
+name: rigorous-proof-citation-discipline
 description: 'Enforce rigorous proof writing: no skipped logical steps, and every
   theorem or lemma must either be cited to the literature or proved in full.'
-name: rigorous_proof_citation_discipline
-pipeline_stages:
-- writing
-source: seed
-success_rate: 1.0
-tags:
-- writing
-- proof
-- rigor
-- theorem
-- lemma
-- citation
-- latex
-- paper
-usage_count: 0
-version: '1.0'
+metadata:
+  legacy_frontmatter:
+    agent_roles:
+    - writer
+    created_at: '2026-03-20T06:30:46.018424'
+    pipeline_stages:
+    - writing
+    source: seed
+    success_rate: 1.0
+    tags:
+    - writing
+    - proof
+    - rigor
+    - theorem
+    - lemma
+    - citation
+    - latex
+    - paper
+    usage_count: 0
+    version: '1.0'
 ---
-
 # Rigorous Proof and Citation Discipline
 
 ## When to apply

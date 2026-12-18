@@ -1,30 +1,37 @@
 ---
 name: compileiq-debug
-description: >
-  Use when something is wrong: Search() hangs, all evaluations return
-  INVALID_SCORE, scores aren't improving, every config returns the same
-  number, ptxas errors fill the log, CV% is too high, or a winning ACF
-  candidate needs NCU profiling to explain. Symptom-indexed table on top.
-  Triggers on "compileiq hang", "socket timeout", "INVALID_SCORE",
-  "not converging", "every score is the same", "TypeError fromhex",
-  "ncu profile", "register spill", "ptxas error",
-  "not in expected format", "high cv".
-when_to_use: |
-  - User reports any unexpected behavior from Search() or its results.
-  - User wants to NCU-profile a winning ACF to understand WHY it helps.
-  - High CV% on validation runs that won't drop with longer warmup.
-  Don't use when:
-  - It's actually an environment problem (use compileiq-bootstrap first).
-  - The search ran fine and the user just wants to validate (use
-    compileiq-validate-result).
+description: 'Use when something is wrong: Search() hangs, all evaluations return
+  INVALID_SCORE, scores aren''t improving, every config returns the same number, ptxas
+  errors fill the log, CV% is too high, or a winning ACF candidate needs NCU profiling
+  to explain. Symptom-indexed table on top. Triggers on "compileiq hang", "socket
+  timeout", "INVALID_SCORE", "not converging", "every score is the same", "TypeError
+  fromhex", "ncu profile", "register spill", "ptxas error", "not in expected format",
+  "high cv".
+
+  '
 license: CC-BY-4.0 AND Apache-2.0
+allowed-tools: Bash Read
 metadata:
-  version: "1.2.0"
+  version: 1.2.0
   author: CompileIQ Team <compileiq@nvidia.com>
   domain: compiler-optimization
-  tags: [compileiq, cuda, ptxas, compiler-optimization, autotuning]
-allowed-tools: Bash Read
-paths: ["**/*.py", "**/*.csv", "**/*.ptx", "**/*.acf"]
+  tags:
+  - compileiq
+  - cuda
+  - ptxas
+  - compiler-optimization
+  - autotuning
+  legacy_frontmatter:
+    when_to_use: "- User reports any unexpected behavior from Search() or its results.\n\
+      - User wants to NCU-profile a winning ACF to understand WHY it helps.\n- High\
+      \ CV% on validation runs that won't drop with longer warmup.\nDon't use when:\n\
+      - It's actually an environment problem (use compileiq-bootstrap first).\n- The\
+      \ search ran fine and the user just wants to validate (use\n  compileiq-validate-result).\n"
+    paths:
+    - '**/*.py'
+    - '**/*.csv'
+    - '**/*.ptx'
+    - '**/*.acf'
 ---
 
 # compileiq-debug

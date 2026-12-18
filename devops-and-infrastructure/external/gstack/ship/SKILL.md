@@ -1,23 +1,26 @@
 ---
 name: gstack-ship
-preamble-tier: 4
-version: 1.0.0
-description: "Ship it: merge the base, run tests, review the diff, bump VERSION and CHANGELOG, push and create a PR. Use for: ship it, create a pr, push to main. (gstack)"
+description: 'Ship it: merge the base, run tests, review the diff, bump VERSION and
+  CHANGELOG, push and create a PR. Use for: ship it, create a pr, push to main. (gstack)'
 allowed-tools:
-  - Bash
-  - Read
-  - Write
-  - Edit
-  - Grep
-  - Glob
-  - Agent
-  - AskUserQuestion
-  - WebSearch
-  - Bash(~/.claude/skills/gstack/bin/gstack-skill-load:*)
-triggers:
-  - ship it
-  - create a pr
-  - push to main
+- Bash
+- Read
+- Write
+- Edit
+- Grep
+- Glob
+- Agent
+- AskUserQuestion
+- WebSearch
+- Bash(~/.claude/skills/gstack/bin/gstack-skill-load:*)
+metadata:
+  legacy_frontmatter:
+    preamble-tier: 4
+    version: 1.0.0
+    triggers:
+    - ship it
+    - create a pr
+    - push to main
 ---
 <!-- AUTO-GENERATED from SKILL.md.tmpl — do not edit directly -->
 <!-- Regenerate: bun run gen:skill-docs -->

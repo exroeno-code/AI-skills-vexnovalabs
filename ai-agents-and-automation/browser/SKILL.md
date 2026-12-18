@@ -1,4 +1,10 @@
-﻿# Skill: Browser Execution
+---
+name: browser
+description: Automate real browsers with Playwright for testing, page inspection,
+  screenshots, and browser workflows.
+metadata: {}
+---
+# Skill: Browser Execution
 
 Automate a real browser for web testing using Playwright (Python).
 

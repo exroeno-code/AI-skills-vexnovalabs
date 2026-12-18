@@ -1,27 +1,40 @@
 ---
-name: "cudaq-importing"
-title: "CUDA-Q Importing"
-description: "Use when porting circuits from another framework (e.g. Qiskit) into CUDA-Q kernels while preserving the source algorithm and validation fidelity."
-version: "1.0.2"
-author: "CUDA-Q Team <cuda-quantum@nvidia.com>"
-tags: [cuda-quantum, quantum-computing, importing, porting, migration, qiskit, kernels, nvidia]
-tools: [Read, Glob, Grep]
-license: "Apache-2.0"
-compatibility: "Python 3.10+"
+name: cudaq-importing
+description: Use when porting circuits from another framework (e.g. Qiskit) into CUDA-Q
+  kernels while preserving the source algorithm and validation fidelity.
+license: Apache-2.0
 metadata:
-    author: "CUDA-Q Team <cuda-quantum@nvidia.com>"
-    short-description: "Port circuits from other frameworks into CUDA-Q"
+  author: CUDA-Q Team <cuda-quantum@nvidia.com>
+  short-description: Port circuits from other frameworks into CUDA-Q
+  tags:
+  - cuda-quantum
+  - quantum-computing
+  - importing
+  - porting
+  - migration
+  - qiskit
+  - nvidia
+  languages:
+  - python
+  domain: quantum
+  legacy_frontmatter:
+    title: CUDA-Q Importing
+    version: 1.0.2
+    author: CUDA-Q Team <cuda-quantum@nvidia.com>
     tags:
-        - cuda-quantum
-        - quantum-computing
-        - importing
-        - porting
-        - migration
-        - qiskit
-        - nvidia
-    languages:
-        - python
-    domain: "quantum"
+    - cuda-quantum
+    - quantum-computing
+    - importing
+    - porting
+    - migration
+    - qiskit
+    - kernels
+    - nvidia
+    tools:
+    - Read
+    - Glob
+    - Grep
+    compatibility: Python 3.10+
 ---
 
 # CUDA-Q Importing

@@ -1,25 +1,26 @@
 ---
-agent_roles:
-- survey
-created_at: '2026-03-19T23:32:30.830435'
+name: literature-decomp
 description: 'Decompose a paper into cognitive primitives: Insight, Research Trending,
   Serendipity.'
-name: literature_decomp
-pipeline_stages:
-- survey
-source: seed
-success_rate: 0.5790309899999999
-tags:
-- survey
-- literature
-- decomposition
-- insight
-- gaps
-- open-problems
-usage_count: 0
-version: '1.0'
+metadata:
+  legacy_frontmatter:
+    agent_roles:
+    - survey
+    created_at: '2026-03-19T23:32:30.830435'
+    pipeline_stages:
+    - survey
+    source: seed
+    success_rate: 0.5790309899999999
+    tags:
+    - survey
+    - literature
+    - decomposition
+    - insight
+    - gaps
+    - open-problems
+    usage_count: 0
+    version: '1.0'
 ---
-
 # Literature Decomposition
 
 ## When to apply

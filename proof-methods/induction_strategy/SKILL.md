@@ -1,24 +1,25 @@
 ---
-agent_roles:
-- theory
-created_at: '2026-03-22T08:19:27.987774'
+name: induction-strategy
 description: Apply mathematical induction to prove properties over structured objects.
-name: induction_strategy
-pipeline_stages:
-- proof_attempt
-- lemma_decomposition
-- formalization
-source: seed
-tags:
-- theory
-- proof
-- induction
-- recursion
-- natural-numbers
-usage_count: 0
-version: '1.0'
+metadata:
+  legacy_frontmatter:
+    agent_roles:
+    - theory
+    created_at: '2026-03-22T08:19:27.987774'
+    pipeline_stages:
+    - proof_attempt
+    - lemma_decomposition
+    - formalization
+    source: seed
+    tags:
+    - theory
+    - proof
+    - induction
+    - recursion
+    - natural-numbers
+    usage_count: 0
+    version: '1.0'
 ---
-
 # Induction Strategy
 
 ## When to apply

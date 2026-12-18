@@ -1,22 +1,31 @@
 ---
 name: docmd-dev
-description: Use this skill when contributing to the docmd framework itself (cloned `docmd/` monorepo) or authoring custom plugins, templates, and engines. Covers the v0.11 monorepo architecture (`@docmd/api` lean SDK vs `@docmd/runtime`, per-platform `@docmd/engine-rust-*`, `@docmd/skills`, detached `@docmd/live`, Default UI v2 + `@docmd/template-classic`), supporting micro-libraries (`lite-audit`, `lite-matter`, `lite-mdx`, `lite-template`, `lite-hl`, `embed-lite`), plugin/template authoring (`definePlugin`, `defineTemplate`, declarative `phase`, `onRouteGraph`, `onWorkspacePostBuild`), and the CodeQL / `lite-audit` security gate.
-audience: developer
-load_command: docmd skills install --dev
-version: 0.11.0
-verified_against:
-  docmd: "0.11.0"
-  node: ">=20"
-  dev_node: ">=24"
-  tested_on: 2026-12-16
-repository: https://github.com/docmd-io/docmd
-docs: https://docs.docmd.io
-llms_context: https://docs.docmd.io/llms-full.txt
-siblings:
-  - name: docmd-skills
-    when: building, configuring, validating, serving, or deploying a docmd site
-  - name: docmd-writer
-    when: writing, structuring, or reviewing the prose inside a docmd site
+description: Use this skill when contributing to the docmd framework itself (cloned
+  `docmd/` monorepo) or authoring custom plugins, templates, and engines. Covers the
+  v0.11 monorepo architecture (`@docmd/api` lean SDK vs `@docmd/runtime`, per-platform
+  `@docmd/engine-rust-*`, `@docmd/skills`, detached `@docmd/live`, Default UI v2 +
+  `@docmd/template-classic`), supporting micro-libraries (`lite-audit`, `lite-matter`,
+  `lite-mdx`, `lite-template`, `lite-hl`, `embed-lite`), plugin/template authoring
+  (`definePlugin`, `defineTemplate`, declarative `phase`, `onRouteGraph`, `onWorkspacePostBuild`),
+  and the CodeQL / `lite-audit` security gate.
+metadata:
+  legacy_frontmatter:
+    audience: developer
+    load_command: docmd skills install --dev
+    version: 0.11.0
+    verified_against:
+      docmd: 0.11.0
+      node: '>=20'
+      dev_node: '>=24'
+      tested_on: 2026-12-16
+    repository: https://github.com/docmd-io/docmd
+    docs: https://docs.docmd.io
+    llms_context: https://docs.docmd.io/llms-full.txt
+    siblings:
+    - name: docmd-skills
+      when: building, configuring, validating, serving, or deploying a docmd site
+    - name: docmd-writer
+      when: writing, structuring, or reviewing the prose inside a docmd site
 ---
 
 # docmd Agent Skill (Developer)

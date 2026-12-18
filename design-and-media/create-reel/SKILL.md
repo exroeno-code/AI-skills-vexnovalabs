@@ -1,4 +1,10 @@
-﻿---
+---
+name: create-reel
+description: Generate a vertical short-form video with a hook, captions, Remotion
+  rendering, preview, and optional publishing.
+metadata: {}
+---
+---
 name: create-reel
 description: Generates a 9:16 vertical Reel with hook, captions, and renders MP4 via Remotion, then posts it.
 ---

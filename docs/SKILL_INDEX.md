@@ -2,7 +2,7 @@
 
 All skill packages are grouped by practical domain. Every skill retains its own folder and its supporting files.
 
-**283 skills** are archived: 121 original Claude-oriented packages, 17 EurekaClaw research skills, 43 VEXNOVA-authored skill packages, 25 first-batch external entries, 29 additional external entries, and 48 newly curated external skills.
+**284 skills** are archived: 121 original Claude-oriented packages, 17 EurekaClaw research skills, 43 VEXNOVA-authored skill packages, 25 first-batch external entries, 29 additional external entries, and 48 newly curated external skills.
 
 ## Claude skill archive
 
@@ -354,3 +354,8 @@ The following 48 entries are selected imports from the sources documented in [Ex
 - [`design-review`](../design-and-media/external/gstack/design-review/SKILL.md)
 - [`plan-ceo-review`](../business-and-operations/external/gstack/plan-ceo-review/SKILL.md)
 - [`guard`](../ai-security/external/gstack/guard/SKILL.md)
+
+
+### VEXNOVA workspace routing
+
+- [`vexnova-skill-routing-and-verification`](../ai-agent-engineering/vexnova-skill-routing-and-verification/SKILL.md)

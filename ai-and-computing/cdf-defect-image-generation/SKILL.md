@@ -1,19 +1,28 @@
 ---
 name: cdf-defect-image-generation
-description: Generate synthetic PCB inspection images on Kubernetes with the SMT Defect Image Generation (DIG) DAG in CDF Orchestration. The DAG renders components in simulation, turns the renders into realistic golden images (sim2real), and uses AnomalyGen to add texture defects such as solder bridges, excess solder or missing components. Simulation can also render shift, tombstone and sideflip pose defects. Use it to build DIG payloads, pick a pipeline mode (full, simulation, sim2real or defect-only), check GPU readiness, follow a run, and match each defect image to its golden and simulated source. Not for running Simulation, Augmentation or AnomalyGen on their own.
-version: "1.0.4"
+description: Generate synthetic PCB inspection images on Kubernetes with the SMT Defect
+  Image Generation (DIG) DAG in CDF Orchestration. The DAG renders components in simulation,
+  turns the renders into realistic golden images (sim2real), and uses AnomalyGen to
+  add texture defects such as solder bridges, excess solder or missing components.
+  Simulation can also render shift, tombstone and sideflip pose defects. Use it to
+  build DIG payloads, pick a pipeline mode (full, simulation, sim2real or defect-only),
+  check GPU readiness, follow a run, and match each defect image to its golden and
+  simulated source. Not for running Simulation, Augmentation or AnomalyGen on their
+  own.
 license: CC-BY-4.0 AND Apache-2.0
 metadata:
   owner: NVIDIA
   service: cosmos-data-factory
-  version: "1.0.4"
-  reviewed: "2026-10-20"
+  version: 1.0.4
+  reviewed: '2026-10-20'
   author: NVIDIA
   tags:
-    - physical-ai
-    - cdf-orchestration
-    - defect-image-generation
-    - smt
+  - physical-ai
+  - cdf-orchestration
+  - defect-image-generation
+  - smt
+  legacy_frontmatter:
+    version: 1.0.4
 ---
 
 # CDF Orchestration — SMT Defect Image Generation

@@ -1,18 +1,21 @@
 ---
 name: gstack
-preamble-tier: 1
-version: 1.2.0
-description: "Picks the right gstack skill: planning, review, QA, shipping, docs, security or design. Use for: gstack, which gstack skill, route this with gstack. (gstack)"
+description: 'Picks the right gstack skill: planning, review, QA, shipping, docs,
+  security or design. Use for: gstack, which gstack skill, route this with gstack.
+  (gstack)'
 allowed-tools:
-  - Bash
-  - Read
-  - AskUserQuestion
-  - Bash(~/.claude/skills/gstack/bin/gstack-skill-load:*)
-triggers:
-  - gstack
-  - which gstack skill
-  - route this with gstack
-
+- Bash
+- Read
+- AskUserQuestion
+- Bash(~/.claude/skills/gstack/bin/gstack-skill-load:*)
+metadata:
+  legacy_frontmatter:
+    preamble-tier: 1
+    version: 1.2.0
+    triggers:
+    - gstack
+    - which gstack skill
+    - route this with gstack
 ---
 <!-- AUTO-GENERATED from SKILL.md.tmpl — do not edit directly -->
 <!-- Regenerate: bun run gen:skill-docs -->

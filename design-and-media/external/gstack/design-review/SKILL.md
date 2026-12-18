@@ -1,23 +1,26 @@
 ---
 name: design-review
-preamble-tier: 4
-version: 2.0.0
-description: "Designer's eye QA: fixes live visual/spacing issues; --build checks UI while you build it (for plans, use /plan-design-review; not 1-line tweaks). (gstack)"
+description: 'Designer''s eye QA: fixes live visual/spacing issues; --build checks
+  UI while you build it (for plans, use /plan-design-review; not 1-line tweaks). (gstack)'
 allowed-tools:
-  - Bash
-  - Read
-  - Write
-  - Edit
-  - Glob
-  - Grep
-  - AskUserQuestion
-  - WebSearch
-  - Bash(~/.claude/skills/gstack/bin/gstack-skill-load:*)
-triggers:
-  - visual design audit
-  - design qa
-  - fix design issues
-  - check the UI I am building
+- Bash
+- Read
+- Write
+- Edit
+- Glob
+- Grep
+- AskUserQuestion
+- WebSearch
+- Bash(~/.claude/skills/gstack/bin/gstack-skill-load:*)
+metadata:
+  legacy_frontmatter:
+    preamble-tier: 4
+    version: 2.0.0
+    triggers:
+    - visual design audit
+    - design qa
+    - fix design issues
+    - check the UI I am building
 ---
 <!-- AUTO-GENERATED from SKILL.md.tmpl — do not edit directly -->
 <!-- Regenerate: bun run gen:skill-docs -->

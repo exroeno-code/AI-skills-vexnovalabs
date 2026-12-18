@@ -1,11 +1,19 @@
 ---
 name: deepstream-generate-pipeline
-description: Build DeepStream GStreamer pipelines interactively. Use when the user asks about pipelines for video/image inference, detection, tracking, or streaming — including natural phrases like 'pipeline to infer on image', 'run inference on video', 'detect objects in stream', 'save inference output', 'deepstream pipeline', 'gst-launch pipeline', 'process video with detection', 'build a pipeline', or any request involving GStreamer/DeepStream elements (nvinfer, nvstreammux, nvtracker, etc.).
-owner: NVIDIA CORPORATION
-service: deepstream
-version: 1.0.0
-reviewed: 2026-04-27
+description: Build DeepStream GStreamer pipelines interactively. Use when the user
+  asks about pipelines for video/image inference, detection, tracking, or streaming
+  — including natural phrases like 'pipeline to infer on image', 'run inference on
+  video', 'detect objects in stream', 'save inference output', 'deepstream pipeline',
+  'gst-launch pipeline', 'process video with detection', 'build a pipeline', or any
+  request involving GStreamer/DeepStream elements (nvinfer, nvstreammux, nvtracker,
+  etc.).
 license: CC-BY-4.0 AND Apache-2.0
+metadata:
+  legacy_frontmatter:
+    owner: NVIDIA CORPORATION
+    service: deepstream
+    version: 1.0.0
+    reviewed: 2026-04-27
 ---
 
 # DeepStream Pipeline Builder

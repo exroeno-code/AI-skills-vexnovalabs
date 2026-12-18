@@ -1,3 +1,9 @@
+---
+name: awesome-claude-video-skills
+description: Reference video-production workflows and skills for creating, editing,
+  and validating video content.
+metadata: {}
+---
 # Awesome Claude Video Skills — Reference Index
 
 ## Overview

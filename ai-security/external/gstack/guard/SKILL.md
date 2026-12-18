@@ -1,42 +1,45 @@
 ---
 name: guard
-version: 0.1.0
-description: "Full safety mode: destructive command warnings + directory-scoped edits. Use for: full safety mode, guard against mistakes. (gstack)"
-triggers:
-  - full safety mode
-  - guard against mistakes
-  - maximum safety
+description: 'Full safety mode: destructive command warnings + directory-scoped edits.
+  Use for: full safety mode, guard against mistakes. (gstack)'
 allowed-tools:
-  - Bash
-  - Read
-  - AskUserQuestion
-hooks:
-  PreToolUse:
-    - matcher: "Bash"
-      hooks:
+- Bash
+- Read
+- AskUserQuestion
+metadata:
+  legacy_frontmatter:
+    version: 0.1.0
+    triggers:
+    - full safety mode
+    - guard against mistakes
+    - maximum safety
+    hooks:
+      PreToolUse:
+      - matcher: Bash
+        hooks:
         - type: command
-          command: 'bash -c "exec bash \"$HOME/.claude/skills/gstack/careful/bin/check-careful.sh\""'
-          statusMessage: "Checking for destructive commands..."
-    - matcher: "PowerShell"
-      hooks:
+          command: bash -c "exec bash \"$HOME/.claude/skills/gstack/careful/bin/check-careful.sh\""
+          statusMessage: Checking for destructive commands...
+      - matcher: PowerShell
+        hooks:
         - type: command
-          command: 'bash -c "exec bash \"$HOME/.claude/skills/gstack/careful/bin/check-careful.sh\""'
-          statusMessage: "Checking for destructive commands..."
-    - matcher: "Edit"
-      hooks:
+          command: bash -c "exec bash \"$HOME/.claude/skills/gstack/careful/bin/check-careful.sh\""
+          statusMessage: Checking for destructive commands...
+      - matcher: Edit
+        hooks:
         - type: command
-          command: 'bash -c "exec bash \"$HOME/.claude/skills/gstack/freeze/bin/check-freeze.sh\""'
-          statusMessage: "Checking freeze boundary..."
-    - matcher: "Write"
-      hooks:
+          command: bash -c "exec bash \"$HOME/.claude/skills/gstack/freeze/bin/check-freeze.sh\""
+          statusMessage: Checking freeze boundary...
+      - matcher: Write
+        hooks:
         - type: command
-          command: 'bash -c "exec bash \"$HOME/.claude/skills/gstack/freeze/bin/check-freeze.sh\""'
-          statusMessage: "Checking freeze boundary..."
-    - matcher: "NotebookEdit"
-      hooks:
+          command: bash -c "exec bash \"$HOME/.claude/skills/gstack/freeze/bin/check-freeze.sh\""
+          statusMessage: Checking freeze boundary...
+      - matcher: NotebookEdit
+        hooks:
         - type: command
-          command: 'bash -c "exec bash \"$HOME/.claude/skills/gstack/freeze/bin/check-freeze.sh\""'
-          statusMessage: "Checking freeze boundary..."
+          command: bash -c "exec bash \"$HOME/.claude/skills/gstack/freeze/bin/check-freeze.sh\""
+          statusMessage: Checking freeze boundary...
 ---
 <!-- AUTO-GENERATED from SKILL.md.tmpl — do not edit directly -->
 <!-- Regenerate: bun run gen:skill-docs -->

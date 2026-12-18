@@ -1,10 +1,12 @@
 ---
 name: slides
-description: Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies.
-argument-hint: "[topic] [slide-count]"
+description: Create strategic HTML presentations with Chart.js, design tokens, responsive
+  layouts, copywriting formulas, and contextual slide strategies.
 metadata:
   author: claudekit
-  version: "1.0.0"
+  version: 1.0.0
+  legacy_frontmatter:
+    argument-hint: '[topic] [slide-count]'
 ---
 
 # Slides

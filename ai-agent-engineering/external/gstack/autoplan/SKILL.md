@@ -1,34 +1,49 @@
 ---
 name: autoplan
-preamble-tier: 3
-version: 1.0.0
-description: "Auto-review pipeline for feature plans/RFCs before coding: CEO, design, eng, DX (for PR code diffs, use /review). Use for: autoplan, review plan. (gstack)"
-triggers:
-  - autoplan
-  - review plan
-  - automatic review pipeline
+description: 'Auto-review pipeline for feature plans/RFCs before coding: CEO, design,
+  eng, DX (for PR code diffs, use /review). Use for: autoplan, review plan. (gstack)'
 allowed-tools:
-  - Bash
-  - Read
-  - Write
-  - Edit
-  - Glob
-  - Grep
-  - WebSearch
-  - AskUserQuestion
-  - Bash(~/.claude/skills/gstack/bin/gstack-skill-load:*)
-hooks:
-  PreToolUse:
-    - matcher: "Read"
-      hooks:
+- Bash
+- Read
+- Write
+- Edit
+- Glob
+- Grep
+- WebSearch
+- AskUserQuestion
+- Bash(~/.claude/skills/gstack/bin/gstack-skill-load:*)
+metadata:
+  legacy_frontmatter:
+    preamble-tier: 3
+    version: 1.0.0
+    triggers:
+    - autoplan
+    - review plan
+    - automatic review pipeline
+    hooks:
+      PreToolUse:
+      - matcher: Read
+        hooks:
         - type: command
-          command: "bash -c 'S=\"$HOME/.claude/skills/gstack/autoplan/bin/phase-publication-hook\"\nif [ -f \"$S\" ]; then exec bash \"$S\"; fi\nprintf '\\''%s\\n'\\'' '\\''{\"hookSpecificOutput\":{\"hookEventName\":\"PreToolUse\",\"permissionDecision\":\"deny\",\"permissionDecisionReason\":\"Autoplan publication guard is unavailable. Restore the installed autoplan/bin/phase-publication-hook before continuing this skill.\"}}'\\'''"
-          statusMessage: "Checking Autoplan phase publication..."
-    - matcher: "Agent"
-      hooks:
+          command: 'bash -c ''S="$HOME/.claude/skills/gstack/autoplan/bin/phase-publication-hook"
+
+            if [ -f "$S" ]; then exec bash "$S"; fi
+
+            printf ''\''''%s\n''\'''' ''\''''{"hookSpecificOutput":{"hookEventName":"PreToolUse","permissionDecision":"deny","permissionDecisionReason":"Autoplan
+            publication guard is unavailable. Restore the installed autoplan/bin/phase-publication-hook
+            before continuing this skill."}}''\'''''''
+          statusMessage: Checking Autoplan phase publication...
+      - matcher: Agent
+        hooks:
         - type: command
-          command: "bash -c 'S=\"$HOME/.claude/skills/gstack/autoplan/bin/phase-publication-hook\"\nif [ -f \"$S\" ]; then exec bash \"$S\"; fi\nprintf '\\''%s\\n'\\'' '\\''{\"hookSpecificOutput\":{\"hookEventName\":\"PreToolUse\",\"permissionDecision\":\"deny\",\"permissionDecisionReason\":\"Autoplan publication guard is unavailable. Restore the installed autoplan/bin/phase-publication-hook before continuing this skill.\"}}'\\'''"
-          statusMessage: "Checking Autoplan phase publication..."
+          command: 'bash -c ''S="$HOME/.claude/skills/gstack/autoplan/bin/phase-publication-hook"
+
+            if [ -f "$S" ]; then exec bash "$S"; fi
+
+            printf ''\''''%s\n''\'''' ''\''''{"hookSpecificOutput":{"hookEventName":"PreToolUse","permissionDecision":"deny","permissionDecisionReason":"Autoplan
+            publication guard is unavailable. Restore the installed autoplan/bin/phase-publication-hook
+            before continuing this skill."}}''\'''''''
+          statusMessage: Checking Autoplan phase publication...
 ---
 <!-- AUTO-GENERATED from SKILL.md.tmpl — do not edit directly -->
 <!-- Regenerate: bun run gen:skill-docs -->

@@ -1,26 +1,27 @@
 ---
-agent_roles:
-- writer
-created_at: '2026-03-20T06:30:46.018152'
+name: latex-algorithm-and-syntax
 description: When writing LaTeX papers, place algorithms in proper LaTeX algorithm
   environments and perform a syntax sanity check before finalizing the output.
-name: latex_algorithm_and_syntax
-pipeline_stages:
-- writing
-source: seed
-success_rate: 1.0
-tags:
-- writing
-- latex
-- algorithm
-- pseudocode
-- syntax
-- compilation
-- paper
-usage_count: 0
-version: '1.0'
+metadata:
+  legacy_frontmatter:
+    agent_roles:
+    - writer
+    created_at: '2026-03-20T06:30:46.018152'
+    pipeline_stages:
+    - writing
+    source: seed
+    success_rate: 1.0
+    tags:
+    - writing
+    - latex
+    - algorithm
+    - pseudocode
+    - syntax
+    - compilation
+    - paper
+    usage_count: 0
+    version: '1.0'
 ---
-
 # LaTeX Algorithms and Syntax Sanity
 
 ## When to apply

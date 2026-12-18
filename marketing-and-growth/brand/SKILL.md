@@ -1,10 +1,13 @@
 ---
 name: brand
-description: Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guides.
-argument-hint: "[update|review|create] [args]"
+description: Brand voice, visual identity, messaging frameworks, asset management,
+  brand consistency. Activate for branded content, tone of voice, marketing assets,
+  brand compliance, style guides.
 metadata:
   author: claudekit
-  version: "1.0.0"
+  version: 1.0.0
+  legacy_frontmatter:
+    argument-hint: '[update|review|create] [args]'
 ---
 
 # Brand

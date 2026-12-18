@@ -1,9 +1,13 @@
 ---
 name: cdf-simulation
-description: Component-owned guidance for CDF Simulation requests submitted directly or through Airflow-triggered DIG Flow Catalog prompts — golden THT board, THT pin-geometry variation, good/clean SMT images, structural pose defects, and solder texture defects, from a board USD. Turns one matched prompt into one validated `cdf.CDFJob` build and its compiled JobOrder payload; it never executes a render itself. Requires a caller-supplied board USD and output root, asks for either when missing from an interactive request, and resolves optional details with fixed, documented defaults.
+description: Component-owned guidance for CDF Simulation requests submitted directly
+  or through Airflow-triggered DIG Flow Catalog prompts — golden THT board, THT pin-geometry
+  variation, good/clean SMT images, structural pose defects, and solder texture defects,
+  from a board USD. Turns one matched prompt into one validated `cdf.CDFJob` build
+  and its compiled JobOrder payload; it never executes a render itself. Requires a
+  caller-supplied board USD and output root, asks for either when missing from an
+  interactive request, and resolves optional details with fixed, documented defaults.
 license: Apache-2.0
-owner: NVIDIA
-service: cdf-simulation
 metadata:
   version: 1.0.0
   author: NVIDIA CDF <cdf@nvidia.com>
@@ -14,6 +18,9 @@ metadata:
   - pcba
   - aoi
   - airflow
+  legacy_frontmatter:
+    owner: NVIDIA
+    service: cdf-simulation
 ---
 
 # cdf-simulation

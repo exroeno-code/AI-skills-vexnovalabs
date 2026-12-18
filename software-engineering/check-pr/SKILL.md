@@ -1,15 +1,18 @@
 ---
 name: check-pr
-description: >
-  Check a GitHub, GitLab, or Perforce PR/MR/CL for review comments, failing
-  checks, and PR-body gaps. Use when asked to inspect, fix, or prepare a change
-  for submission.
+description: 'Check a GitHub, GitLab, or Perforce PR/MR/CL for review comments, failing
+  checks, and PR-body gaps. Use when asked to inspect, fix, or prepare a change for
+  submission.
+
+  '
 license: MIT
-compatibility: Requires git and gh (GitHub CLI), glab (GitLab CLI), or p4 (Perforce CLI) installed and authenticated.
+allowed-tools: Bash(gh:*) Bash(glab:*) Bash(git:*) Bash(p4:*)
 metadata:
   author: greptileai
-  version: "1.3"
-allowed-tools: Bash(gh:*) Bash(glab:*) Bash(git:*) Bash(p4:*)
+  version: '1.3'
+  legacy_frontmatter:
+    compatibility: Requires git and gh (GitHub CLI), glab (GitLab CLI), or p4 (Perforce
+      CLI) installed and authenticated.
 ---
 
 # Check PR

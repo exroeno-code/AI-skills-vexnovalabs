@@ -1,15 +1,25 @@
 ---
-name: "amc-run-video-calibration"
-description: "Calibrates pre-recorded `cam_*.mp4` datasets through the AutoMagicCalib REST API. Use for user-supplied local MP4s; route live RTSP streams to `amc-run-rtsp-calibration`."
-owner: "NVIDIA CORPORATION"
-service: "auto-magic-calib"
-reviewed: "2026-04-28"
-license: "Apache-2.0"
-permissions: [env, file_read, network]
+name: amc-run-video-calibration
+description: Calibrates pre-recorded `cam_*.mp4` datasets through the AutoMagicCalib
+  REST API. Use for user-supplied local MP4s; route live RTSP streams to `amc-run-rtsp-calibration`.
+license: Apache-2.0
 metadata:
-  version: "1.0.0"
-  author: "Shubham Agrawal <shuagrawal@nvidia.com>"
-  tags: [amc, calibration, rest-api, camera, python]
+  version: 1.0.0
+  author: Shubham Agrawal <shuagrawal@nvidia.com>
+  tags:
+  - amc
+  - calibration
+  - rest-api
+  - camera
+  - python
+  legacy_frontmatter:
+    owner: NVIDIA CORPORATION
+    service: auto-magic-calib
+    reviewed: '2026-04-28'
+    permissions:
+    - env
+    - file_read
+    - network
 ---
 
 # Skill: Calibrate from Video Files

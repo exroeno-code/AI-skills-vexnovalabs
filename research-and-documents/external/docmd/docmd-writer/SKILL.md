@@ -1,22 +1,29 @@
 ---
 name: docmd-writer
-description: Use this skill when writing or reviewing prose inside a docmd site. Owns Diataxis doc types, voice, page structure, release-note style (flat H3 + bullets), blog articles, and code-block conventions; defers to docmd-skills for exact container, layout, variable, and frontmatter mechanics. Multi-lingual, OKF-aware, and SEO-aware.
-audience: writer
-load_command: docmd skills install
-version: 0.11.0
-verified_against:
-  docmd: "0.11.0"
-  node: ">=20"
-  dev_node: ">=24"
-  tested_on: 2026-12-16
-repository: https://github.com/docmd-io/docmd
-docs: https://docs.docmd.io
-llms_context: https://docs.docmd.io/llms-full.txt
-siblings:
-  - name: docmd-skills
-    when: configuring, building, or deploying the docmd site itself, or looking up exact container/MDX/variable syntax
-  - name: docmd-dev
-    when: working on the docmd framework in the cloned `docmd/` monorepo or building custom plugins/templates
+description: Use this skill when writing or reviewing prose inside a docmd site. Owns
+  Diataxis doc types, voice, page structure, release-note style (flat H3 + bullets),
+  blog articles, and code-block conventions; defers to docmd-skills for exact container,
+  layout, variable, and frontmatter mechanics. Multi-lingual, OKF-aware, and SEO-aware.
+metadata:
+  legacy_frontmatter:
+    audience: writer
+    load_command: docmd skills install
+    version: 0.11.0
+    verified_against:
+      docmd: 0.11.0
+      node: '>=20'
+      dev_node: '>=24'
+      tested_on: 2026-12-16
+    repository: https://github.com/docmd-io/docmd
+    docs: https://docs.docmd.io
+    llms_context: https://docs.docmd.io/llms-full.txt
+    siblings:
+    - name: docmd-skills
+      when: configuring, building, or deploying the docmd site itself, or looking
+        up exact container/MDX/variable syntax
+    - name: docmd-dev
+      when: working on the docmd framework in the cloned `docmd/` monorepo or building
+        custom plugins/templates
 ---
 
 # docmd Agent Skill (Writer)

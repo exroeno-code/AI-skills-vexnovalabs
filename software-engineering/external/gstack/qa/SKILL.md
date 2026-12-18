@@ -1,23 +1,26 @@
 ---
 name: qa
-preamble-tier: 4
-version: 2.0.0
-description: Use when you test the site, API, CLI, background jobs, workers, or webhooks and fix bugs (for report-only without edits, use /qa-only). (gstack)
+description: Use when you test the site, API, CLI, background jobs, workers, or webhooks
+  and fix bugs (for report-only without edits, use /qa-only). (gstack)
 allowed-tools:
-  - Bash
-  - Read
-  - Write
-  - Edit
-  - Glob
-  - Grep
-  - AskUserQuestion
-  - WebSearch
-  - Bash(~/.claude/skills/gstack/bin/gstack-skill-load:*)
-triggers:
-  - qa test this
-  - find bugs on site
-  - test the site
-  - worst-case data
+- Bash
+- Read
+- Write
+- Edit
+- Glob
+- Grep
+- AskUserQuestion
+- WebSearch
+- Bash(~/.claude/skills/gstack/bin/gstack-skill-load:*)
+metadata:
+  legacy_frontmatter:
+    preamble-tier: 4
+    version: 2.0.0
+    triggers:
+    - qa test this
+    - find bugs on site
+    - test the site
+    - worst-case data
 ---
 <!-- AUTO-GENERATED from SKILL.md.tmpl — do not edit directly -->
 <!-- Regenerate: bun run gen:skill-docs -->

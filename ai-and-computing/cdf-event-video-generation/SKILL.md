@@ -1,19 +1,29 @@
 ---
 name: cdf-event-video-generation
-description: Run the CDF Orchestration Event Video Generation DAG on Kubernetes or OSMO - image-to-video anomaly generation, auto-labeling, and anomaly dataset generation. Select for requests about event video generation, anomaly video generation, image-to-video synthesis, Cosmos3 image2video, anomaly dataset creation, safety/surveillance SDG, or generating person-falling, person-climbing, person-running, fighting, smoking/vaping, fire/smoke, or shoplifting video clips from a seed image. Covers both event_video_generation_dag_k8s and the external-endpoints-only event_video_generation_dag_osmo. Runs environment setup first when controller readiness is unknown. Not for person-crop clothing/attribute augmentation (that is cdf-image-attribute-augmentation) and not for video style transfer.
-version: "1.0.2"
+description: Run the CDF Orchestration Event Video Generation DAG on Kubernetes or
+  OSMO - image-to-video anomaly generation, auto-labeling, and anomaly dataset generation.
+  Select for requests about event video generation, anomaly video generation, image-to-video
+  synthesis, Cosmos3 image2video, anomaly dataset creation, safety/surveillance SDG,
+  or generating person-falling, person-climbing, person-running, fighting, smoking/vaping,
+  fire/smoke, or shoplifting video clips from a seed image. Covers both event_video_generation_dag_k8s
+  and the external-endpoints-only event_video_generation_dag_osmo. Runs environment
+  setup first when controller readiness is unknown. Not for person-crop clothing/attribute
+  augmentation (that is cdf-image-attribute-augmentation) and not for video style
+  transfer.
 license: CC-BY-4.0 AND Apache-2.0
 metadata:
   owner: NVIDIA
   service: cosmos-data-factory
-  version: "1.0.2"
-  reviewed: "2026-10-09"
+  version: 1.0.2
+  reviewed: '2026-10-09'
   author: NVIDIA
   tags:
-    - physical-ai
-    - cdf-orchestration
-    - event-video-generation
-    - cosmos
+  - physical-ai
+  - cdf-orchestration
+  - event-video-generation
+  - cosmos
+  legacy_frontmatter:
+    version: 1.0.2
 ---
 
 # CDF Orchestration — Event Video Generation

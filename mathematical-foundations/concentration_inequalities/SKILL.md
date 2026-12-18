@@ -1,28 +1,29 @@
 ---
-agent_roles:
-- theory
-created_at: '2026-03-22T08:19:27.987305'
+name: concentration-inequalities
 description: Apply basic concentration inequalities such as Hoeffding, Bernstein,
   and McDiarmid to derive tail bounds and sample complexity guarantees.
-name: concentration_inequalities
-pipeline_stages:
-- formalization
-- lemma_decomposition
-- proof_attempt
-source: seed
-tags:
-- theory
-- probability
-- concentration
-- hoeffding
-- bernstein
-- mcdiarmid
-- tail-bounds
-- sample-complexity
-usage_count: 0
-version: '1.0'
+metadata:
+  legacy_frontmatter:
+    agent_roles:
+    - theory
+    created_at: '2026-03-22T08:19:27.987305'
+    pipeline_stages:
+    - formalization
+    - lemma_decomposition
+    - proof_attempt
+    source: seed
+    tags:
+    - theory
+    - probability
+    - concentration
+    - hoeffding
+    - bernstein
+    - mcdiarmid
+    - tail-bounds
+    - sample-complexity
+    usage_count: 0
+    version: '1.0'
 ---
-
 # Basic Concentration Inequalities
 
 ## When to apply

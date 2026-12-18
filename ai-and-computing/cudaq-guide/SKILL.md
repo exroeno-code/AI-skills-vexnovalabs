@@ -1,25 +1,37 @@
 ---
-name: "cudaq-guide"
-title: "CUDA-Q Guide"
-description: "Use for CUDA-Q setup, simulation targets, QPU access, and @cudaq.kernel authoring guidance."
-version: "1.1.2"
-author: "CUDA-Q Team <cuda-quantum@nvidia.com>"
-tags: [cuda-quantum, quantum-computing, onboarding, getting-started, authoring, kernels, nvidia]
-tools: [Read, Glob, Grep]
-license: "Apache-2.0"
-compatibility: "Python 3.10+, C++ 20"
+name: cudaq-guide
+description: Use for CUDA-Q setup, simulation targets, QPU access, and @cudaq.kernel
+  authoring guidance.
+license: Apache-2.0
 metadata:
-    author: "CUDA-Q Team <cuda-quantum@nvidia.com>"
+  author: CUDA-Q Team <cuda-quantum@nvidia.com>
+  tags:
+  - cuda-quantum
+  - quantum-computing
+  - onboarding
+  - getting-started
+  - nvidia
+  languages:
+  - python
+  - c++
+  domain: quantum
+  legacy_frontmatter:
+    title: CUDA-Q Guide
+    version: 1.1.2
+    author: CUDA-Q Team <cuda-quantum@nvidia.com>
     tags:
-        - cuda-quantum
-        - quantum-computing
-        - onboarding
-        - getting-started
-        - nvidia
-    languages:
-        - python
-        - c++
-    domain: "quantum"
+    - cuda-quantum
+    - quantum-computing
+    - onboarding
+    - getting-started
+    - authoring
+    - kernels
+    - nvidia
+    tools:
+    - Read
+    - Glob
+    - Grep
+    compatibility: Python 3.10+, C++ 20
 ---
 
 # CUDA-Q Guide

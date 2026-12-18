@@ -1,30 +1,31 @@
 ---
-agent_roles:
-- theory
-created_at: '2026-03-22T08:19:27.988621'
+name: underdamped-langevin-convergence
 description: Analyze convergence of underdamped Langevin diffusion and its discretizations
   using the Section 4 perspective from Sinho Chewi's log-concave sampling notes.
-name: underdamped_langevin_convergence
-pipeline_stages:
-- formalization
-- lemma_decomposition
-- proof_attempt
-source: seed
-tags:
-- theory
-- sampling
-- langevin
-- underdamped-langevin
-- kinetic-langevin
-- hamiltonian
-- hypocoercivity
-- wasserstein
-- kl-divergence
-- log-concave
-usage_count: 0
-version: '1.0'
+metadata:
+  legacy_frontmatter:
+    agent_roles:
+    - theory
+    created_at: '2026-03-22T08:19:27.988621'
+    pipeline_stages:
+    - formalization
+    - lemma_decomposition
+    - proof_attempt
+    source: seed
+    tags:
+    - theory
+    - sampling
+    - langevin
+    - underdamped-langevin
+    - kinetic-langevin
+    - hamiltonian
+    - hypocoercivity
+    - wasserstein
+    - kl-divergence
+    - log-concave
+    usage_count: 0
+    version: '1.0'
 ---
-
 # Underdamped Langevin Convergence Analysis
 
 ## Primary source

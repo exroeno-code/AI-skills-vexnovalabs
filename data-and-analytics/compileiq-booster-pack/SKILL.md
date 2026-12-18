@@ -1,32 +1,40 @@
 ---
 name: compileiq-booster-pack
-description: >
-  Use BEFORE running a full CompileIQ search. Walks through downloading a
-  Booster Pack from NVIDIA/CompileIQ GitHub Releases, applying ACF candidates
-  one at a time to the user's compiler (raw PTXAS, NVCC, Triton, Helion,
-  FlashInfer), and keeping only candidates that compile, pass correctness,
-  and beat the no-ACF baseline. Includes the mandatory Debug-pack O0/O3
-  ACF-injection canary that proves the ACF is reaching PTXAS. Triggers on
-  "booster pack", "ACF", "apply-controls", "speed up without searching",
-  "helion fp8", "flashinfer batch decode", "debug pack".
-when_to_use: |
-  - Workload is close to a published pack (Helion FP8 quant / causal
-    depthwise conv / Gated DeltaNet fwd; FlashInfer BatchDecode is a known
-    related workload).
-  - User wants a fast shortcut before paying for a full CompileIQ search.
-  - User asks "is there a known-good config for X?"
-  Don't use when:
-  - User lacks a stable baseline, correctness check, or benchmark setup.
-  - Workload has nothing in common with available packs; skip to
-    compileiq-run-search.
+description: 'Use BEFORE running a full CompileIQ search. Walks through downloading
+  a Booster Pack from NVIDIA/CompileIQ GitHub Releases, applying ACF candidates one
+  at a time to the user''s compiler (raw PTXAS, NVCC, Triton, Helion, FlashInfer),
+  and keeping only candidates that compile, pass correctness, and beat the no-ACF
+  baseline. Includes the mandatory Debug-pack O0/O3 ACF-injection canary that proves
+  the ACF is reaching PTXAS. Triggers on "booster pack", "ACF", "apply-controls",
+  "speed up without searching", "helion fp8", "flashinfer batch decode", "debug pack".
+
+  '
 license: CC-BY-4.0 AND Apache-2.0
+allowed-tools: Bash Read
 metadata:
-  version: "1.2.0"
+  version: 1.2.0
   author: CompileIQ Team <compileiq@nvidia.com>
   domain: compiler-optimization
-  tags: [compileiq, cuda, ptxas, compiler-optimization, autotuning]
-allowed-tools: Bash Read
-paths: ["**/*.cu", "**/*.cuh", "**/*.acf", "**/*.py", "**/*.sh"]
+  tags:
+  - compileiq
+  - cuda
+  - ptxas
+  - compiler-optimization
+  - autotuning
+  legacy_frontmatter:
+    when_to_use: "- Workload is close to a published pack (Helion FP8 quant / causal\n\
+      \  depthwise conv / Gated DeltaNet fwd; FlashInfer BatchDecode is a known\n\
+      \  related workload).\n- User wants a fast shortcut before paying for a full\
+      \ CompileIQ search.\n- User asks \"is there a known-good config for X?\"\nDon't\
+      \ use when:\n- User lacks a stable baseline, correctness check, or benchmark\
+      \ setup.\n- Workload has nothing in common with available packs; skip to\n \
+      \ compileiq-run-search.\n"
+    paths:
+    - '**/*.cu'
+    - '**/*.cuh'
+    - '**/*.acf'
+    - '**/*.py'
+    - '**/*.sh'
 ---
 
 # compileiq-booster-pack

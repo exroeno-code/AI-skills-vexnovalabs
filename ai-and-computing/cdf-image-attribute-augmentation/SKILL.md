@@ -1,19 +1,25 @@
 ---
 name: cdf-image-attribute-augmentation
-description: Run the CDF Orchestration Image Attribute Augmentation DAG on Kubernetes - person-crop clothing augmentation, attribute search, and augmented dataset generation. Select for requests about image attribute augmentation, person attribute search, person re-identification data, clothing augmentation, attribute captions, augmentation payloads, run status, or result retrieval. Runs environment setup first when controller readiness is unknown. Not for video or defect-image generation.
-version: "1.0.1"
+description: Run the CDF Orchestration Image Attribute Augmentation DAG on Kubernetes
+  - person-crop clothing augmentation, attribute search, and augmented dataset generation.
+  Select for requests about image attribute augmentation, person attribute search,
+  person re-identification data, clothing augmentation, attribute captions, augmentation
+  payloads, run status, or result retrieval. Runs environment setup first when controller
+  readiness is unknown. Not for video or defect-image generation.
 license: CC-BY-4.0 AND Apache-2.0
 metadata:
   owner: NVIDIA
   service: cosmos-data-factory
-  version: "1.0.1"
-  reviewed: "2026-10-09"
+  version: 1.0.1
+  reviewed: '2026-10-09'
   author: NVIDIA
   tags:
-    - physical-ai
-    - cdf-orchestration
-    - image-attribute-augmentation
-    - cosmos
+  - physical-ai
+  - cdf-orchestration
+  - image-attribute-augmentation
+  - cosmos
+  legacy_frontmatter:
+    version: 1.0.1
 ---
 
 # CDF Orchestration — Image Attribute Augmentation

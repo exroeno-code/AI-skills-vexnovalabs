@@ -1,28 +1,29 @@
 ---
-agent_roles:
-- theory
-created_at: '2026-03-22T08:19:27.987627'
+name: eluder-dimension
 description: Reason about Eluder dimension, generalized Eluder dimension, and generalized
   Eluder-type coefficients in sequential learning and bandit proofs.
-name: eluder_dimension
-pipeline_stages:
-- formalization
-- lemma_decomposition
-- proof_attempt
-source: seed
-tags:
-- theory
-- bandits
-- reinforcement-learning
-- online-learning
-- eluder-dimension
-- generalized-eluder-dimension
-- generalized-eluder-coefficient
-- function-class
-usage_count: 0
-version: '1.0'
+metadata:
+  legacy_frontmatter:
+    agent_roles:
+    - theory
+    created_at: '2026-03-22T08:19:27.987627'
+    pipeline_stages:
+    - formalization
+    - lemma_decomposition
+    - proof_attempt
+    source: seed
+    tags:
+    - theory
+    - bandits
+    - reinforcement-learning
+    - online-learning
+    - eluder-dimension
+    - generalized-eluder-dimension
+    - generalized-eluder-coefficient
+    - function-class
+    usage_count: 0
+    version: '1.0'
 ---
-
 # Eluder Dimension and Generalized Eluder Geometry
 
 ## When to apply

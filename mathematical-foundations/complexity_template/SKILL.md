@@ -1,27 +1,28 @@
 ---
-agent_roles:
-- theory
-created_at: '2026-03-22T08:19:27.987144'
+name: complexity-template
 description: Template for sample complexity and generalization bound proofs in ML
   theory.
-name: complexity_template
-pipeline_stages:
-- formalization
-- proof_attempt
-- lemma_decomposition
-source: seed
-tags:
-- theory
-- complexity
-- sample-complexity
-- VC-dimension
-- PAC-learning
-- generalization
-- covering-numbers
-usage_count: 0
-version: '1.0'
+metadata:
+  legacy_frontmatter:
+    agent_roles:
+    - theory
+    created_at: '2026-03-22T08:19:27.987144'
+    pipeline_stages:
+    - formalization
+    - proof_attempt
+    - lemma_decomposition
+    source: seed
+    tags:
+    - theory
+    - complexity
+    - sample-complexity
+    - VC-dimension
+    - PAC-learning
+    - generalization
+    - covering-numbers
+    usage_count: 0
+    version: '1.0'
 ---
-
 # Sample Complexity / Generalization Bound Template
 
 ## When to apply

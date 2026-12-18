@@ -1,17 +1,19 @@
 ---
 name: cuopt-multi-objective-exploration
-version: "26.12.00"
-description: Trace, complete, and interpret the Pareto frontier across competing objectives using repeated single-objective cuOpt solves (weighted-sum and ε-constraint).
+description: Trace, complete, and interpret the Pareto frontier across competing objectives
+  using repeated single-objective cuOpt solves (weighted-sum and ε-constraint).
 license: Apache-2.0
-origin: cuopt-skill-evolution
 metadata:
   author: NVIDIA cuOpt Team
   tags:
-    - multi-objective
-    - pareto
-    - epsilon-constraint
-    - tradeoff
-    - workflow
+  - multi-objective
+  - pareto
+  - epsilon-constraint
+  - tradeoff
+  - workflow
+  legacy_frontmatter:
+    version: 26.12.00
+    origin: cuopt-skill-evolution
 ---
 
 

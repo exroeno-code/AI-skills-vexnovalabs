@@ -1,25 +1,26 @@
 ---
-agent_roles:
-- writer
-created_at: '2026-03-20T00:06:37.961421'
+name: paper-structure
 description: 'Standard structure for a theory paper: abstract, intro, related work,
   main results, proofs, conclusion.'
-name: paper_structure
-pipeline_stages:
-- writing
-source: seed
-success_rate: 1.0
-tags:
-- writing
-- latex
-- paper
-- structure
-- theorem
-- proof
-usage_count: 0
-version: '1.0'
+metadata:
+  legacy_frontmatter:
+    agent_roles:
+    - writer
+    created_at: '2026-03-20T00:06:37.961421'
+    pipeline_stages:
+    - writing
+    source: seed
+    success_rate: 1.0
+    tags:
+    - writing
+    - latex
+    - paper
+    - structure
+    - theorem
+    - proof
+    usage_count: 0
+    version: '1.0'
 ---
-
 # Theory Paper Structure
 
 ## Standard sections

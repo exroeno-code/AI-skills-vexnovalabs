@@ -1,30 +1,31 @@
 ---
-agent_roles:
-- theory
-created_at: '2026-03-22T08:19:27.988283'
+name: overdamped-langevin-convergence
 description: Analyze convergence of overdamped Langevin diffusion and Langevin Monte
   Carlo using the Section 4 toolkit from Sinho Chewi's log-concave sampling notes.
-name: overdamped_langevin_convergence
-pipeline_stages:
-- formalization
-- lemma_decomposition
-- proof_attempt
-source: seed
-tags:
-- theory
-- sampling
-- langevin
-- overdamped-langevin
-- lmc
-- log-concave
-- wasserstein
-- kl-divergence
-- girsanov
-- convex-optimization
-usage_count: 0
-version: '1.0'
+metadata:
+  legacy_frontmatter:
+    agent_roles:
+    - theory
+    created_at: '2026-03-22T08:19:27.988283'
+    pipeline_stages:
+    - formalization
+    - lemma_decomposition
+    - proof_attempt
+    source: seed
+    tags:
+    - theory
+    - sampling
+    - langevin
+    - overdamped-langevin
+    - lmc
+    - log-concave
+    - wasserstein
+    - kl-divergence
+    - girsanov
+    - convex-optimization
+    usage_count: 0
+    version: '1.0'
 ---
-
 # Overdamped Langevin Convergence Analysis
 
 ## Primary source

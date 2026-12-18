@@ -1,24 +1,31 @@
 ---
 name: docmd-skills
-description: Use this skill when working with a docmd site: scaffolding, configuring, building, serving in production, running diagnostics (`doctor` + `lite-audit`), validating links, using variables & personalisation, authoring containers/MDX/playgrounds/blogs/OpenAPI reference pages, configuring plugins, or deploying. Covers the CLI, typed `DocmdConfig` (`defineConfig`), templates & palettes, layouts, blog & RSS, 8-provider analytics, MCP (`stdio` and `POST /mcp`), migration, and deployment.
-audience: user
-load_command: docmd skills install
-version: 0.11.0
-verified_against:
-  docmd: "0.11.0"
-  node: ">=20"
-  dev_node: ">=24"
-  tested_on: 2026-12-16
-repository: https://github.com/docmd-io/docmd
-docs: https://docs.docmd.io
-llms_context: https://docs.docmd.io/llms-full.txt
-siblings:
-  - name: docmd-dev
-    when: working on the docmd framework itself (cloned `docmd/` monorepo) or authoring custom plugins/templates/engines
-  - name: docmd-writer
-    when: writing, structuring, or reviewing the prose inside a docmd site
+description: 'Use this skill when working with a docmd site: scaffolding, configuring,
+  building, serving in production, running diagnostics (`doctor` + `lite-audit`),
+  validating links, using variables & personalisation, authoring containers/MDX/playgrounds/blogs/OpenAPI
+  reference pages, configuring plugins, or deploying. Covers the CLI, typed `DocmdConfig`
+  (`defineConfig`), templates & palettes, layouts, blog & RSS, 8-provider analytics,
+  MCP (`stdio` and `POST /mcp`), migration, and deployment.'
+metadata:
+  legacy_frontmatter:
+    audience: user
+    load_command: docmd skills install
+    version: 0.11.0
+    verified_against:
+      docmd: 0.11.0
+      node: '>=20'
+      dev_node: '>=24'
+      tested_on: 2026-12-16
+    repository: https://github.com/docmd-io/docmd
+    docs: https://docs.docmd.io
+    llms_context: https://docs.docmd.io/llms-full.txt
+    siblings:
+    - name: docmd-dev
+      when: working on the docmd framework itself (cloned `docmd/` monorepo) or authoring
+        custom plugins/templates/engines
+    - name: docmd-writer
+      when: writing, structuring, or reviewing the prose inside a docmd site
 ---
-
 # docmd Agent Skill (User / Site Operator)
 
 Use this skill when the user wants to **build, configure, validate, serve, or deploy a docmd v0.11 documentation site**. Installed via `npx docmd skills install` alongside **docmd-writer** (and **docmd-dev** via `--dev`).

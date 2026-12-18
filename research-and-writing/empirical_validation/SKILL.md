@@ -1,24 +1,25 @@
 ---
-agent_roles:
-- experiment
-created_at: '2026-03-20T00:06:37.960352'
+name: empirical-validation
 description: 'Validate theoretical bounds empirically: verify the bound holds and
   is tight.'
-name: empirical_validation
-pipeline_stages:
-- experiment
-source: seed
-success_rate: 1.0
-tags:
-- experiment
-- validation
-- numerical
-- bounds
-- ablation
-usage_count: 0
-version: '1.0'
+metadata:
+  legacy_frontmatter:
+    agent_roles:
+    - experiment
+    created_at: '2026-03-20T00:06:37.960352'
+    pipeline_stages:
+    - experiment
+    source: seed
+    success_rate: 1.0
+    tags:
+    - experiment
+    - validation
+    - numerical
+    - bounds
+    - ablation
+    usage_count: 0
+    version: '1.0'
 ---
-
 # Empirical Validation of Theoretical Bounds
 
 ## When to apply

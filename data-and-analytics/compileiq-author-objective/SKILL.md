@@ -1,28 +1,41 @@
 ---
 name: compileiq-author-objective
-description: >
-  Use when writing the objective_function= passed to Search(). Covers the two
-  legal signatures (compiler-only str vs mixed list), the baseline-knockout
-  branch, per-eval cache busting, framework-specific --apply-controls
-  injection (raw PTXAS, NVCC, Triton, Helion, cuTeDSL/FA4, FlashInfer),
-  correctness-before-timing, INVALID_SCORE handling, and the Debug-pack
-  O0/O3 ACF-injection canary that must pass before launching a search.
-  Triggers on "objective function", "apply-controls", "INVALID_SCORE",
-  "save_compiler_config", "baseline knockout", "BASELINE_CONFIG", "every config
-  returns the same score", "TypeError fromhex".
-when_to_use: |
-  - About to write or modify the function passed as objective_function=.
-  - Search runs but every config returns an identical score (canary fails).
-  - Getting TypeError around fromhex or bytes (legacy pattern).
-  - Search hangs on individual configs (timeout/correctness handling missing).
+description: 'Use when writing the objective_function= passed to Search(). Covers
+  the two legal signatures (compiler-only str vs mixed list), the baseline-knockout
+  branch, per-eval cache busting, framework-specific --apply-controls injection (raw
+  PTXAS, NVCC, Triton, Helion, cuTeDSL/FA4, FlashInfer), correctness-before-timing,
+  INVALID_SCORE handling, and the Debug-pack O0/O3 ACF-injection canary that must
+  pass before launching a search. Triggers on "objective function", "apply-controls",
+  "INVALID_SCORE", "save_compiler_config", "baseline knockout", "BASELINE_CONFIG",
+  "every config returns the same score", "TypeError fromhex".
+
+  '
 license: CC-BY-4.0 AND Apache-2.0
+allowed-tools: Bash Read
 metadata:
-  version: "1.2.0"
+  version: 1.2.0
   author: CompileIQ Team <compileiq@nvidia.com>
   domain: compiler-optimization
-  tags: [compileiq, cuda, ptxas, compiler-optimization, autotuning]
-allowed-tools: Bash Read
-paths: ["**/*.py", "**/*.cu", "**/*.cuh"]
+  tags:
+  - compileiq
+  - cuda
+  - ptxas
+  - compiler-optimization
+  - autotuning
+  legacy_frontmatter:
+    when_to_use: '- About to write or modify the function passed as objective_function=.
+
+      - Search runs but every config returns an identical score (canary fails).
+
+      - Getting TypeError around fromhex or bytes (legacy pattern).
+
+      - Search hangs on individual configs (timeout/correctness handling missing).
+
+      '
+    paths:
+    - '**/*.py'
+    - '**/*.cu'
+    - '**/*.cuh'
 ---
 
 # compileiq-author-objective

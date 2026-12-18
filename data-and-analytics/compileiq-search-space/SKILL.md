@@ -1,28 +1,41 @@
 ---
 name: compileiq-search-space
-description: >
-  Use when picking the search_space= argument for Search(). Covers the three
-  provider classes (PtxasSearchSpace, NvccSearchSpace, LocalSearchSpaceBin),
-  how to pin a version/variant/tag, the attention-focused 'att' variant for
-  attention kernels (FlashAttention, GQA, MHA, MLA, FlashInfer Batch Decode),
-  air-gapped mirroring via CIQ_SEARCH_SPACES_DIR, and custom user-defined
-  search spaces built from compileiq.search_spaces.base primitives. Triggers
-  on "search space", "PtxasSearchSpace", "NvccSearchSpace", "air-gapped
-  compileiq", "offline compileiq", "CIQ_SEARCH_SPACES_DIR", "attention
-  variant", "ptxas att".
-when_to_use: |
-  - About to instantiate Search() and need to pick a search_space.
-  - Network-restricted host that can't reach github.com/releases.
-  - Have a one-off .bin and want to use it directly.
-  - Want to pin a specific search-space release for reproducibility.
+description: 'Use when picking the search_space= argument for Search(). Covers the
+  three provider classes (PtxasSearchSpace, NvccSearchSpace, LocalSearchSpaceBin),
+  how to pin a version/variant/tag, the attention-focused ''att'' variant for attention
+  kernels (FlashAttention, GQA, MHA, MLA, FlashInfer Batch Decode), air-gapped mirroring
+  via CIQ_SEARCH_SPACES_DIR, and custom user-defined search spaces built from compileiq.search_spaces.base
+  primitives. Triggers on "search space", "PtxasSearchSpace", "NvccSearchSpace", "air-gapped
+  compileiq", "offline compileiq", "CIQ_SEARCH_SPACES_DIR", "attention variant", "ptxas
+  att".
+
+  '
 license: CC-BY-4.0 AND Apache-2.0
+allowed-tools: Bash Read
 metadata:
-  version: "1.2.0"
+  version: 1.2.0
   author: CompileIQ Team <compileiq@nvidia.com>
   domain: compiler-optimization
-  tags: [compileiq, cuda, ptxas, compiler-optimization, autotuning]
-allowed-tools: Bash Read
-paths: ["**/*.py", "**/*.yaml", "**/*.yml"]
+  tags:
+  - compileiq
+  - cuda
+  - ptxas
+  - compiler-optimization
+  - autotuning
+  legacy_frontmatter:
+    when_to_use: '- About to instantiate Search() and need to pick a search_space.
+
+      - Network-restricted host that can''t reach github.com/releases.
+
+      - Have a one-off .bin and want to use it directly.
+
+      - Want to pin a specific search-space release for reproducibility.
+
+      '
+    paths:
+    - '**/*.py'
+    - '**/*.yaml'
+    - '**/*.yml'
 ---
 
 # compileiq-search-space

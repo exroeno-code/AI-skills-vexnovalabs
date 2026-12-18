@@ -1,23 +1,24 @@
 ---
-agent_roles:
-- theory
-created_at: '2026-03-22T08:19:27.987447'
+name: contradiction-proof
 description: Prove a statement by assuming its negation leads to a contradiction.
-name: contradiction_proof
-pipeline_stages:
-- proof_attempt
-- formalization
-source: seed
-tags:
-- theory
-- proof
-- contradiction
-- reductio-ad-absurdum
-- impossibility
-usage_count: 0
-version: '1.0'
+metadata:
+  legacy_frontmatter:
+    agent_roles:
+    - theory
+    created_at: '2026-03-22T08:19:27.987447'
+    pipeline_stages:
+    - proof_attempt
+    - formalization
+    source: seed
+    tags:
+    - theory
+    - proof
+    - contradiction
+    - reductio-ad-absurdum
+    - impossibility
+    usage_count: 0
+    version: '1.0'
 ---
-
 # Proof by Contradiction
 
 ## When to apply

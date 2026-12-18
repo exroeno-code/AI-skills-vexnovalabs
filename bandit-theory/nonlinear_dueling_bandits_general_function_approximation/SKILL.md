@@ -1,31 +1,32 @@
 ---
-agent_roles:
-- theory
-created_at: '2026-03-22T08:19:27.988111'
+name: nonlinear-dueling-bandits-general-function-approximation
 description: Prove regret and uncertainty bounds for nonlinear contextual dueling
   bandits under the Bradley-Terry preference model, with general reward classes, regularized
   policy optimization, and preference-based Eluder dimensions.
-name: nonlinear_dueling_bandits_general_function_approximation
-pipeline_stages:
-- formalization
-- lemma_decomposition
-- proof_attempt
-source: seed
-tags:
-- theory
-- bandits
-- dueling-bandits
-- contextual-bandits
-- nonlinear-function-approximation
-- bradley-terry
-- sigmoid-link
-- regularized-policy-optimization
-- eluder-dimension
-- preference-learning
-usage_count: 0
-version: '1.0'
+metadata:
+  legacy_frontmatter:
+    agent_roles:
+    - theory
+    created_at: '2026-03-22T08:19:27.988111'
+    pipeline_stages:
+    - formalization
+    - lemma_decomposition
+    - proof_attempt
+    source: seed
+    tags:
+    - theory
+    - bandits
+    - dueling-bandits
+    - contextual-bandits
+    - nonlinear-function-approximation
+    - bradley-terry
+    - sigmoid-link
+    - regularized-policy-optimization
+    - eluder-dimension
+    - preference-learning
+    usage_count: 0
+    version: '1.0'
 ---
-
 # Proof Skills for Nonlinear Dueling Bandits with General Function Approximation
 
 This skill is a proof-oriented LaTeX template for **nonlinear contextual dueling bandits** under the Bradley--Terry (sigmoid) preference model, with **general reward function classes** and **general regularized policy optimization**.

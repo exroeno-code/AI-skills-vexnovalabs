@@ -1,27 +1,28 @@
 ---
-agent_roles:
-- theory
-created_at: '2026-03-22T08:19:27.986985'
+name: compactness-argument
 description: Apply compactness (finite subcover / sequential compactness) to reduce
   infinite problems to finite ones.
-name: compactness_argument
-pipeline_stages:
-- proof_attempt
-- formalization
-- lemma_decomposition
-source: seed
-tags:
-- theory
-- proof
-- compactness
-- topology
-- analysis
-- covering
-- finite-subcover
-usage_count: 0
-version: '1.0'
+metadata:
+  legacy_frontmatter:
+    agent_roles:
+    - theory
+    created_at: '2026-03-22T08:19:27.986985'
+    pipeline_stages:
+    - proof_attempt
+    - formalization
+    - lemma_decomposition
+    source: seed
+    tags:
+    - theory
+    - proof
+    - compactness
+    - topology
+    - analysis
+    - covering
+    - finite-subcover
+    usage_count: 0
+    version: '1.0'
 ---
-
 # Compactness Arguments
 
 ## When to apply

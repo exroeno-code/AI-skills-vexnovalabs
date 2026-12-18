@@ -1,26 +1,42 @@
 ---
 name: compileiq-bootstrap
-description: >
-  Use when starting a fresh CompileIQ project, hitting a hang on the first evaluation, or before
-  running any other compileiq-* skill. Verifies CUDA 13.3+, ptxas, GPU access,
-  that `from compileiq.ciq import Search` and friends resolve, and that
-  `PtxasSearchSpace().retrieve()` returns a real path. Documents the env vars
-  that control timeouts, caching, and search-space mirroring. Triggers on
-  "set up compileiq", "compileiq doesn't work", "first eval hangs", "where do
-  search spaces come from", "air-gapped compileiq".
-when_to_use: |
-  - First time a user opens a CompileIQ project.
-  - Search() hangs on its first evaluation (almost always a non-BLAS cause now).
-  - Before invoking any other compileiq-* skill in this session.
-  Don't use when: the env is already validated in this session.
+description: 'Use when starting a fresh CompileIQ project, hitting a hang on the first
+  evaluation, or before running any other compileiq-* skill. Verifies CUDA 13.3+,
+  ptxas, GPU access, that `from compileiq.ciq import Search` and friends resolve,
+  and that `PtxasSearchSpace().retrieve()` returns a real path. Documents the env
+  vars that control timeouts, caching, and search-space mirroring. Triggers on "set
+  up compileiq", "compileiq doesn''t work", "first eval hangs", "where do search spaces
+  come from", "air-gapped compileiq".
+
+  '
 license: CC-BY-4.0 AND Apache-2.0
+allowed-tools: Bash Read
 metadata:
-  version: "1.2.0"
+  version: 1.2.0
   author: CompileIQ Team <compileiq@nvidia.com>
   domain: compiler-optimization
-  tags: [compileiq, cuda, ptxas, compiler-optimization, autotuning]
-allowed-tools: Bash Read
-paths: ["**/*.py", "**/*.cu", "**/*.acf", "**/*.yaml", "**/*.yml"]
+  tags:
+  - compileiq
+  - cuda
+  - ptxas
+  - compiler-optimization
+  - autotuning
+  legacy_frontmatter:
+    when_to_use: '- First time a user opens a CompileIQ project.
+
+      - Search() hangs on its first evaluation (almost always a non-BLAS cause now).
+
+      - Before invoking any other compileiq-* skill in this session.
+
+      Don''t use when: the env is already validated in this session.
+
+      '
+    paths:
+    - '**/*.py'
+    - '**/*.cu'
+    - '**/*.acf'
+    - '**/*.yaml'
+    - '**/*.yml'
 ---
 
 # compileiq-bootstrap

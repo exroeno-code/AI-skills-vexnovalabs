@@ -1,27 +1,38 @@
 ---
 name: compileiq-run-search
-description: >
-  Use when composing the Search(...) call and calling .start(). Covers the
-  four worker classes (MultiProcessWorker / IsoMultiProcessWorker / RayWorker
-  / AsyncWorker) and when to pick each, SearchConfiguration sizing rules,
-  dump_results checkpointing, tracker_config choice (Disabled / Loguru /
-  MLflow), num_workers/task_timeout semantics, and GPU clock locking for
-  stable measurements. Triggers on "Search()", "tuner.start()", "pool_size",
-  "num_workers", "task_timeout", "IsoMultiProcessWorker", "RayWorker",
-  "dump_results", "MLflow", "GPU clocks".
-when_to_use: |
-  - About to instantiate Search() and call .start().
-  - Search converges too slow / too fast and the user is unsure how to size.
-  - Search is hanging on a few configs (need IsoMultiProcessWorker + timeout).
-  - Migrating from local to a Ray cluster.
+description: 'Use when composing the Search(...) call and calling .start(). Covers
+  the four worker classes (MultiProcessWorker / IsoMultiProcessWorker / RayWorker
+  / AsyncWorker) and when to pick each, SearchConfiguration sizing rules, dump_results
+  checkpointing, tracker_config choice (Disabled / Loguru / MLflow), num_workers/task_timeout
+  semantics, and GPU clock locking for stable measurements. Triggers on "Search()",
+  "tuner.start()", "pool_size", "num_workers", "task_timeout", "IsoMultiProcessWorker",
+  "RayWorker", "dump_results", "MLflow", "GPU clocks".
+
+  '
 license: CC-BY-4.0 AND Apache-2.0
+allowed-tools: Bash Read
 metadata:
-  version: "1.2.0"
+  version: 1.2.0
   author: CompileIQ Team <compileiq@nvidia.com>
   domain: compiler-optimization
-  tags: [compileiq, cuda, ptxas, compiler-optimization, autotuning]
-allowed-tools: Bash Read
-paths: ["**/*.py"]
+  tags:
+  - compileiq
+  - cuda
+  - ptxas
+  - compiler-optimization
+  - autotuning
+  legacy_frontmatter:
+    when_to_use: '- About to instantiate Search() and call .start().
+
+      - Search converges too slow / too fast and the user is unsure how to size.
+
+      - Search is hanging on a few configs (need IsoMultiProcessWorker + timeout).
+
+      - Migrating from local to a Ray cluster.
+
+      '
+    paths:
+    - '**/*.py'
 ---
 
 # compileiq-run-search

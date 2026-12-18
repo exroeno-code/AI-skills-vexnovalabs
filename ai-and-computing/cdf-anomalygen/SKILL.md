@@ -1,25 +1,28 @@
 ---
 name: cdf-anomalygen
-description: >-
-  Use when running the CDF AnomalyGen pipeline over a defect dataset — mask placement,
-  fine-tuning, synthetic defect-image generation (SDG), evaluation, quality refinement, and
-  pseudo-labeling — even when the user names only one stage.
+description: Use when running the CDF AnomalyGen pipeline over a defect dataset —
+  mask placement, fine-tuning, synthetic defect-image generation (SDG), evaluation,
+  quality refinement, and pseudo-labeling — even when the user names only one stage.
 license: Apache-2.0
-compatibility: >-
-  Requires a CUDA GPU and the built env (native .venv or the Docker image); Hugging Face auth +
-  network access to download the model checkpoints.
 metadata:
   owner: NVIDIA
   service: anomaly generation
   version: 1.2.0
   author: NVIDIA <nvidia@nvidia.com>
   tags:
-      - physical-ai
-      - anomaly-generation
-      - cosmos
-      - fine-tuning
-  languages: [python]
-  frameworks: [pytorch, cosmos, diffusion]
+  - physical-ai
+  - anomaly-generation
+  - cosmos
+  - fine-tuning
+  languages:
+  - python
+  frameworks:
+  - pytorch
+  - cosmos
+  - diffusion
+  legacy_frontmatter:
+    compatibility: Requires a CUDA GPU and the built env (native .venv or the Docker
+      image); Hugging Face auth + network access to download the model checkpoints.
 ---
 
 # Skill: cdf-anomalygen

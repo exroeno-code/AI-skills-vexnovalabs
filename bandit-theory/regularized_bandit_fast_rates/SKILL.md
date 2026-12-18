@@ -1,32 +1,33 @@
 ---
-agent_roles:
-- theory
-created_at: '2026-03-22T08:19:27.988459'
+name: regularized-bandit-fast-rates
 description: Use regularized objectives in contextual bandits and RL to prove fast
   statistical rates, especially O(1/eps) offline sample complexity and logarithmic
   online regret under KL or f-divergence regularization.
-name: regularized_bandit_fast_rates
-pipeline_stages:
-- formalization
-- lemma_decomposition
-- proof_attempt
-source: seed
-tags:
-- theory
-- bandits
-- contextual-bandits
-- offline-learning
-- online-learning
-- kl-regularization
-- f-divergence
-- fast-rates
-- sample-complexity
-- regret
-- rlhf
-usage_count: 0
-version: '1.0'
+metadata:
+  legacy_frontmatter:
+    agent_roles:
+    - theory
+    created_at: '2026-03-22T08:19:27.988459'
+    pipeline_stages:
+    - formalization
+    - lemma_decomposition
+    - proof_attempt
+    source: seed
+    tags:
+    - theory
+    - bandits
+    - contextual-bandits
+    - offline-learning
+    - online-learning
+    - kl-regularization
+    - f-divergence
+    - fast-rates
+    - sample-complexity
+    - regret
+    - rlhf
+    usage_count: 0
+    version: '1.0'
 ---
-
 # Fast Rates from Regularized Objectives in Bandits and RL
 
 ## When to apply

@@ -1,14 +1,18 @@
 ---
 name: complexa-evaluate-pdbs
-description: >
-  Agent runbook for evaluating an existing PDB directory through the separately
-  installed first-party Proteina-Complexa CLI. Use to refold or score designs,
-  compute interface pAE, i_pLDDT, scRMSD, motif RMSD, or designability, run
-  complexa analysis, or assess third-party BindCraft, AlphaProteo, or RFdiffusion
-  outputs. SKILL.md selects and invokes the evaluation configuration; bundled
-  executables only inspect local readiness and write a run manifest.
-compatibility: "complexa CLI installed (pip install -e .); CUDA GPU; AF2_DIR (colabdesign) or RF3_CKPT_PATH+RF3_EXEC_PATH (rf3_latest); ESMFold weights for monomer paths"
+description: 'Agent runbook for evaluating an existing PDB directory through the separately
+  installed first-party Proteina-Complexa CLI. Use to refold or score designs, compute
+  interface pAE, i_pLDDT, scRMSD, motif RMSD, or designability, run complexa analysis,
+  or assess third-party BindCraft, AlphaProteo, or RFdiffusion outputs. SKILL.md selects
+  and invokes the evaluation configuration; bundled executables only inspect local
+  readiness and write a run manifest.
+
+  '
 allowed-tools: Bash, Read, Write, Env, AskUserQuestion
+metadata:
+  legacy_frontmatter:
+    compatibility: complexa CLI installed (pip install -e .); CUDA GPU; AF2_DIR (colabdesign)
+      or RF3_CKPT_PATH+RF3_EXEC_PATH (rf3_latest); ESMFold weights for monomer paths
 ---
 
 

@@ -1,31 +1,49 @@
 ---
 name: compileiq-validate-result
-description: >
-  Use AFTER a Search has completed and BEFORE claiming any speedup or
-  shipping an ACF. Loads the dump_results CSV, extracts top-K candidates
-  (single-objective) or the Pareto front (multi-objective), re-measures each
-  against the no-ACF baseline with 100+ trials on fresh caches, runs Welch's
-  t-test plus Cohen's d, rejects three classic false-positive patterns
-  (lucky-min / higher-variance / multiple-comparisons-of-N), and saves the
-  validated winner as best.acf. Triggers on "validate result", "extract best
-  config", "Welch's t-test", "is my speedup real", "save best ACF", "pareto
+description: 'Use AFTER a Search has completed and BEFORE claiming any speedup or
+  shipping an ACF. Loads the dump_results CSV, extracts top-K candidates (single-objective)
+  or the Pareto front (multi-objective), re-measures each against the no-ACF baseline
+  with 100+ trials on fresh caches, runs Welch''s t-test plus Cohen''s d, rejects
+  three classic false-positive patterns (lucky-min / higher-variance / multiple-comparisons-of-N),
+  and saves the validated winner as best.acf. Triggers on "validate result", "extract
+  best config", "Welch''s t-test", "is my speedup real", "save best ACF", "pareto
   front", "claim speedup", "ship config".
-when_to_use: |
-  - tuner.start() returned and there's a results CSV.
-  - User wants to ship an ACF to production.
-  - Reported speedup feels too good to be true.
-  Don't use when:
-  - Search hasn't completed (and user hasn't decided to stop early).
-  - User just wants the raw best row — that's one line of pandas.
+
+  '
 license: CC-BY-4.0 AND Apache-2.0
+allowed-tools: Bash Read Write
 metadata:
-  version: "1.2.0"
+  version: 1.2.0
   author: CompileIQ Team <compileiq@nvidia.com>
   domain: compiler-optimization
-  tags: [compileiq, cuda, ptxas, compiler-optimization, autotuning]
-allowed-tools: Bash Read Write
-permissions: [shell, file_write, env]
-paths: ["**/*.csv", "**/*.acf", "**/*.py"]
+  tags:
+  - compileiq
+  - cuda
+  - ptxas
+  - compiler-optimization
+  - autotuning
+  legacy_frontmatter:
+    when_to_use: '- tuner.start() returned and there''s a results CSV.
+
+      - User wants to ship an ACF to production.
+
+      - Reported speedup feels too good to be true.
+
+      Don''t use when:
+
+      - Search hasn''t completed (and user hasn''t decided to stop early).
+
+      - User just wants the raw best row — that''s one line of pandas.
+
+      '
+    permissions:
+    - shell
+    - file_write
+    - env
+    paths:
+    - '**/*.csv'
+    - '**/*.acf'
+    - '**/*.py'
 ---
 
 # compileiq-validate-result
