@@ -12,3 +12,8 @@ Load this file and the universal policy into each relevant Gemini Gem/workspace 
 
 - Confirm that the intended Gem, uploaded files, Search grounding, and Workspace context are actually active and sufficiently complete for this task.
 - Verify important claims against opened primary sources, including publication dates and source coverage. Search grounding does not guarantee that an answer is accurate, current, or fully supported.
+
+
+## Additional mandatory guardrails
+
+Before substantive VEXNOVA work, also read the complete `docs/VEXNOVA-AGENT-GUARDRAILS.md` and apply its platform-specific and production-readiness checks.
