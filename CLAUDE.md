@@ -12,3 +12,8 @@ Load this file in each relevant Claude Project or repository root. It does not c
 
 - Keep context curated; finite context and context rot mean that long conversations are not a substitute for re-reading current source-of-truth files.
 - Treat Artifacts and coding previews as demonstrations until backend services, persistence, live integrations, security controls, deployment, and independent tests are verified. State clearly what is prototype-only.
+
+
+## Additional mandatory guardrails
+
+Before substantive VEXNOVA work, also read the complete `docs/VEXNOVA-AGENT-GUARDRAILS.md` and apply its platform-specific and production-readiness checks.
