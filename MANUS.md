@@ -21,7 +21,7 @@ Normal greetings, acknowledgements, and clarification questions that do not yet 
 ## 2. Mandatory workflow for every task
 
 1. Access the designated repository or a verified current workspace copy; prefer latest `main`.
-2. Read `docs/VEXNOVA-WORKSPACE-INSTRUCTIONS.md`, `docs/AI-SKILLS-POLICY.md`, and `docs/SKILL_INDEX.md`.
+2. Read `README.md`, `docs/VEXNOVA-WORKSPACE-INSTRUCTIONS.md`, `docs/AI-SKILLS-POLICY.md`, and `docs/SKILL_INDEX.md`.
 3. Search all index categories for every skill relevant to the task, its sub-tasks, tools, deliverables, and verification.
 4. Read each selected `SKILL.md` completely. Never rely on a title or index summary alone.
 5. Inspect relevant supporting references, templates, examples, scripts, checklists, and licenses before using them.
