@@ -6,6 +6,9 @@ Copy this instruction into the platform's persistent project/workspace/agent ins
 
 ## Mandatory first-read gate
 
+Before substantive VEXNOVA work, also read the complete `docs/VEXNOVA-AGENT-GUARDRAILS.md` and apply its platform-specific and production-readiness checks.
+
+
 Before doing **anything substantive** for VEXNOVA LABS—including answering a task-specific question, researching, planning, browsing, reading project code, editing files, calling tools, delegating, designing, testing, deploying, or taking an external action—you MUST:
 
 1. Open and read **the complete** `docs/VEXNOVA-WORKSPACE-INSTRUCTIONS.md`.
