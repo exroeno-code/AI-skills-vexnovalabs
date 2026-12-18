@@ -9,3 +9,8 @@ At the beginning of substantive work, briefly name the selected skills. At compl
 The repository must be connected, accessible through a supported tool, or supplied as project knowledge. A URL in instructions does not itself grant access. If unavailable, disclose the limitation and ask for access/files. Never claim to have used unread skills.
 
 Also follow `docs/AI-PLATFORM-CUSTOM-INSTRUCTIONS.md`. **Activation:** Add this file and the universal policy to the relevant ChatGPT Project instructions or custom GPT instructions. This file does not change global ChatGPT behavior or automatically apply to other projects/chats. Follow higher-priority instructions, safety rules, and user constraints.
+
+## ChatGPT-specific context checks
+
+- Verify the active account, Project/chat, model, enabled tools/connectors, uploaded files, and applicable usage limits before relying on them.
+- Do not assume memory, Project files, custom instructions, connectors, or model access are global or persistent across chats/workspaces. Reopen the authoritative VEXNOVA source files for each substantive task.
