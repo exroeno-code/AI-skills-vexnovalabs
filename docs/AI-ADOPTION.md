@@ -13,9 +13,17 @@ A repository cannot remotely force every AI product, account, model, or conversa
 1. Connect the designated GitHub repository, mount a current clone, or attach the skills archive as workspace/project knowledge.
 2. Load `docs/AI-SKILLS-POLICY.md` and `docs/VEXNOVA-WORKSPACE-INSTRUCTIONS.md` into the target AI's persistent project/workspace/agent instructions.
 3. Load the matching platform adapter below.
-5. Ensure the AI can read full skill folders and referenced resources, not just the README/index.
-6. For multi-agent systems, pass the policy to every worker, subagent, browser agent, and external AI service.
-7. Run a routing test with a representative multi-domain request and verify that selected skills were actually read and applied.
+4. Ensure the AI can read full skill folders and referenced resources, not just the README/index.
+5. For multi-agent systems, pass the policy to every worker, subagent, browser agent, and external AI service.
+6. Run the regression scenario in `docs/ROUTING-EVALUATION.md` or an equivalent representative multi-pillar request; verify that selected skills were actually read and applied.
+
+## Manus skill-import notes
+
+Manus supports importing a Skill from the Skills tab using **+ Add → Upload a skill** (a `.skill` file, `.zip` archive, or folder), or **+ Add → Import from GitHub** for a public GitHub repository containing a root-level `SKILL.md`. After importing, add chosen skills to the VEXNOVA project using its **Skills → + Add** project library flow.
+
+The VEXNOVA archive is a monorepo: its 284 skill packages each live in their own category folder, and the repository root does not contain one root-level `SKILL.md`. Do not expect importing the repository root to install all 284 skills as one. Use individually reviewed skill folders/packages or a curated set of per-skill uploads. Preserve referenced scripts, templates and references, and inspect dependencies and licenses before activation. A single ZIP containing many unrelated `SKILL.md` files should not be assumed to install them as separate skills.
+
+Official Manus guide: [How to Share and Use Skills in Manus](https://help.manus.im/en/articles/14753565-how-to-share-and-use-skills-in-manus).
 
 ## Platform adapters
 
