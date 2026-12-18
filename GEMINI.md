@@ -1,7 +1,9 @@
 # Gemini project instructions — VEXNOVA LABS skills
 
-Before substantive work or a task-specific answer, consult https://github.com/exroeno-code/ai-skills-backup.
+**Mandatory for substantive work in any Gemini workspace/Gem where this adapter is loaded.**
 
-Read `docs/AI-SKILLS-POLICY.md` and `docs/SKILL_INDEX.md`, identify all relevant skill packages, read each selected `SKILL.md` in full, and inspect supporting references before acting. Apply the procedures and validation steps. This requirement also applies to delegated agents and tools.
+Before task-specific answers or substantive work, consult https://github.com/exroeno-code/AI-skills-vexnovalabs. Read `docs/AI-SKILLS-POLICY.md` and `docs/SKILL_INDEX.md`, search the full index, select all relevant skills, read each selected `SKILL.md` completely, inspect needed references, apply the workflows, and verify the result.
 
-If the repository is not available in the current Gemini context, disclose the limitation and request access or uploaded skill files. Do not claim to have consulted unavailable content. Higher-priority instructions and safety rules take precedence.
+Briefly name selected skills before work and report the skills actually read/applied, checks performed, and limitations at completion. Pass the policy to delegated agents. If repository access fails, disclose it and request access/files. Never fabricate skill consultation. Higher-priority instructions and safety requirements take precedence.
+
+Load this file and the universal policy into each relevant Gemini Gem/workspace instruction surface. It does not configure every Gemini account or chat automatically.
