@@ -23,6 +23,20 @@ This is a mandatory workspace/repository policy, not a claim that a GitHub file 
 8. **Verify.** Run task-appropriate tests, previews, source checks, calculations, or dry runs. Report what was actually checked and what could not be checked.
 9. **Report transparently.** Before substantive work, briefly identify selected skills. At completion, state exact skills actually read/applied, verification results, and unresolved limitations.
 
+## VEXNOVA's three core pillars
+
+Every task must be classified against all three pillars, including cross-pillar dependencies:
+
+1. **AI & intelligent systems:** AI/ML models, agents, orchestration, inference, memory, RAG, model evaluation, automation, and AI safety.
+2. **Trading & fintech:** financial technology, market and instrument research, strategy development, backtesting, paper trading, portfolio and risk analytics, and financial-system integrations. Keep research, simulation, paper trading, and live activity distinct; no strategy/backtest authorizes a live trade.
+3. **Software & systems engineering:** products, websites, APIs, databases, architecture, infrastructure, cybersecurity, developer tooling, CI/CD, deployment, observability, and reliability.
+
+For multi-pillar work, select specialist skills for each subsystem and add only the shared planning, security, testing, observability, accessibility, and verification skills that fit. The routing skill is mandatory and must always be included.
+
+## Archive count and freshness checks
+
+When quoting the archive size, calculate it from the current branch: count indexed `SKILL.md` links, compare the README's stated total, and compare with the recursive Git tree's `SKILL.md` file count when available (also verify that the tree response is not truncated). Distinguish indexed entries, actual files, and any packages that require external runtimes. Never repeat a stale count or claim that every dependency/runtime is installed.
+
 ## If repository access is unavailable
 
 Do not pretend the skills were consulted. Tell the user, request repository access or the relevant uploaded files, and proceed only when appropriate with the limitation clearly disclosed. Never infer skill instructions from filenames or index summaries alone.
