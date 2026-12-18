@@ -12,10 +12,10 @@ A repository cannot remotely force every AI product, account, model, or conversa
 
 1. Connect the designated GitHub repository, mount a current clone, or attach the skills archive as workspace/project knowledge.
 2. Load `docs/AI-SKILLS-POLICY.md` into the target AI's persistent project/workspace/agent instructions.
-3. Load the matching platform adapter below.
-4. Ensure the AI can read full skill folders and referenced resources, not just the README/index.
-5. For multi-agent systems, pass the policy to every worker, subagent, browser agent, and external AI service.
-6. Run a routing test with a representative multi-domain request and verify that selected skills were actually read and applied.
+4. Load the matching platform adapter below.
+5. Ensure the AI can read full skill folders and referenced resources, not just the README/index.
+6. For multi-agent systems, pass the policy to every worker, subagent, browser agent, and external AI service.
+7. Run a routing test with a representative multi-domain request and verify that selected skills were actually read and applied.
 
 ## Platform adapters
 
@@ -25,15 +25,22 @@ A repository cannot remotely force every AI product, account, model, or conversa
 | Claude / Claude Code | [`CLAUDE.md`](../CLAUDE.md) | Project instructions or repository root for Claude Code. |
 | Gemini | [`GEMINI.md`](../GEMINI.md) | Relevant Gem or workspace instructions. |
 | Manus | [`MANUS.md`](../MANUS.md) | Persistent Manus workspace/agent instructions and connected repository. |
+| v0 | [`V0.md`](../V0.md) | Relevant v0 project instructions/context and imported repository files. |
+| Lovable | [`LOVABLE.md`](../LOVABLE.md) | Relevant Lovable project knowledge/instructions and connected source repository. |
+| Replit | [`REPLIT.md`](../REPLIT.md) | Relevant Replit project instructions/context and repository files. |
 | GitHub Copilot | [`.github/copilot-instructions.md`](../.github/copilot-instructions.md) | Supported Copilot coding-agent/editor workspace contexts. |
 | Cursor | [`.cursor/rules/vexnova-skills.mdc`](../.cursor/rules/vexnova-skills.mdc) | Project rule with `alwaysApply: true`. |
 | Other AI agents | [`AGENTS.md`](../AGENTS.md) | Load as project/agent instructions; pass to every delegated worker. |
 
 ## Universal instruction
 
-Copy this into the persistent instruction field of any AI platform that does not automatically load the relevant adapter:
+Copy the complete [AI Platform Custom Instructions](AI-PLATFORM-CUSTOM-INSTRUCTIONS.md) into the persistent instruction field of any AI platform that does not automatically load the relevant adapter. At minimum, the instruction must require reading the complete `docs/VEXNOVA-WORKSPACE-INSTRUCTIONS.md` first, before any substantive work. The universal instruction is:
 
-> **Mandatory VEXNOVA skills-first rule:** Before every substantive task or task-specific answer in this workspace, consult https://github.com/exroeno-code/AI-skills-vexnovalabs. Read `docs/AI-SKILLS-POLICY.md` and `docs/SKILL_INDEX.md`; search the complete index; select all directly relevant specialist and supporting skills; read each selected `SKILL.md` completely; inspect necessary references; apply the workflows; and verify the result. Pass this requirement to all delegated AI agents. Briefly state selected skills before work and report skills actually used, checks performed, and limitations at completion. If repository access fails, disclose it and request access/files. Never fabricate skill consultation. Higher-priority platform instructions, safety requirements, law, privacy, and user constraints always take precedence.
+> **Mandatory VEXNOVA skills-first rule:** Before every substantive task or task-specific answer in this workspace, consult https://github.com/exroeno-code/AI-skills-vexnovalabs. Read the complete `docs/VEXNOVA-WORKSPACE-INSTRUCTIONS.md` first, then read `docs/AI-SKILLS-POLICY.md` and `docs/SKILL_INDEX.md`; search the complete index; select all directly relevant specialist and supporting skills; read each selected `SKILL.md` completely; inspect necessary references; apply the workflows; and verify the result. Pass this requirement to all delegated AI agents. Briefly state selected skills before work and report skills actually used, checks performed, and limitations at completion. If repository access fails, disclose it and request access/files. Never fabricate skill consultation. Higher-priority platform instructions, safety requirements, law, privacy, and user constraints always take precedence.
+
+## Platform risk register
+
+See [AI Platform Limitations](AI-PLATFORM-LIMITATIONS.md) for documented risk areas and VEXNOVA safeguards for ChatGPT, Claude, Gemini, Manus, v0, Lovable, and Replit.
 
 ## What this does not do
 
