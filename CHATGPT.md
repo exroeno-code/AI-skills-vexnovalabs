@@ -10,6 +10,10 @@ The repository must be connected, accessible through a supported tool, or suppli
 
 Also follow `docs/AI-PLATFORM-CUSTOM-INSTRUCTIONS.md`. **Activation:** Add this file and the universal policy to the relevant ChatGPT Project instructions or custom GPT instructions. This file does not change global ChatGPT behavior or automatically apply to other projects/chats. Follow higher-priority instructions, safety rules, and user constraints.
 
+## VEXNOVA three-pillar routing
+
+Classify substantive work across **AI & intelligent systems**, **trading & fintech**, and **software & systems engineering**. Inspect active project files and resources; read the current workspace instructions, universal policy, complete index, README, and this adapter; select narrow specialist skills for every relevant pillar; read each selected `SKILL.md` completely; and pass the same policy and skill list to delegated agents. For trading work, distinguish research, simulation/backtesting, paper trading, and live execution. No model output or skill may authorize a live trade.
+
 ## ChatGPT-specific context checks
 
 - Verify the active account, Project/chat, model, enabled tools/connectors, uploaded files, and applicable usage limits before relying on them.
