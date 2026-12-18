@@ -113,8 +113,38 @@ def main():
         and p.name.upper().startswith(("LICENSE", "NOTICE", "COPYING"))
         and not any(part in EXCLUDED for part in p.relative_to(root).parts)
     ]
+    # External imports must carry a license/notice at the skill or source-collection
+    # level. The Claude-Skills import uses its explicitly documented central license.
+    missing_license_metadata = []
+    for rel in markers:
+        parts = Path(rel).parts
+        if "external" not in parts:
+            continue
+        external_at = parts.index("external")
+        collection_root = root.joinpath(*parts[:external_at + 2])
+        package_dir = (root / rel).parent
+        candidates = [package_dir, *package_dir.parents]
+        has_notice = False
+        for directory in candidates:
+            if directory == root.parent:
+                break
+            if directory == root or directory == collection_root.parent:
+                break
+            if directory.is_dir() and any(
+                item.is_file()
+                and item.name.upper().startswith(("LICENSE", "NOTICE", "COPYING"))
+                for item in directory.iterdir()
+            ):
+                has_notice = True
+                break
+        if not has_notice and "claude-skills" in parts:
+            has_notice = (root / "licenses" / "Claude-Skills-LICENSE").is_file()
+        if not has_notice:
+            missing_license_metadata.append(rel)
+    for rel in missing_license_metadata:
+        warnings.append(f"{rel}: no license/notice found at package or source-collection level")
     if not license_files:
-        warnings.append("No LICENSE/NOTICE/COPYING files found; review package licensing metadata.")
+        warnings.append("No LICENSE/NOTICE/COPYING files found anywhere in the archive.")
 
     for item in errors:
         print(f"ERROR: {item}")
