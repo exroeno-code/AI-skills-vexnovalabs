@@ -2,7 +2,7 @@
 
 **Mandatory reference:** https://github.com/exroeno-code/AI-skills-vexnovalabs
 
-Before any substantive VEXNOVA task or task-specific answer, every AI agent and subagent MUST first read the complete [`docs/VEXNOVA-WORKSPACE-INSTRUCTIONS.md`](docs/VEXNOVA-WORKSPACE-INSTRUCTIONS.md), then follow [`docs/AI-SKILLS-POLICY.md`](docs/AI-SKILLS-POLICY.md). Read [`docs/SKILL_INDEX.md`](docs/SKILL_INDEX.md), search across all categories, select every relevant skill, read each selected `SKILL.md` completely, and inspect referenced supporting resources before acting.
+Before any substantive VEXNOVA task or task-specific answer, every AI agent and subagent MUST first read [`README.md`](README.md) and the complete [`docs/VEXNOVA-WORKSPACE-INSTRUCTIONS.md`](docs/VEXNOVA-WORKSPACE-INSTRUCTIONS.md), then follow [`docs/AI-SKILLS-POLICY.md`](docs/AI-SKILLS-POLICY.md). Read [`docs/SKILL_INDEX.md`](docs/SKILL_INDEX.md), search across all categories, select every relevant skill, read each selected `SKILL.md` completely, and inspect referenced supporting resources before acting.
 
 This requirement applies to planning, research, browsing, writing, coding, design, analysis, data work, automation, tool use, review, and delegated work. Pass this requirement explicitly to every worker, subagent, browser agent, and external AI tool; do not assume they inherit it.
 
