@@ -11,7 +11,7 @@ Before substantive VEXNOVA work, also read the complete `docs/VEXNOVA-AGENT-GUAR
 
 Before doing **anything substantive** for VEXNOVA LABS—including answering a task-specific question, researching, planning, browsing, reading project code, editing files, calling tools, delegating, designing, testing, deploying, or taking an external action—you MUST:
 
-1. Open and read **the complete** `docs/VEXNOVA-WORKSPACE-INSTRUCTIONS.md`.
+1. Open and read **the complete** `README.md` and `docs/VEXNOVA-WORKSPACE-INSTRUCTIONS.md`.
 2. Open and read **the complete** `docs/AI-SKILLS-POLICY.md`.
 3. Open and search **the complete** `docs/SKILL_INDEX.md`.
 4. Read the applicable platform adapter (`CHATGPT.md`, `CLAUDE.md`, `GEMINI.md`, `MANUS.md`, `V0.md`, `LOVABLE.md`, `REPLIT.md`, or `AGENTS.md`) when it applies.
