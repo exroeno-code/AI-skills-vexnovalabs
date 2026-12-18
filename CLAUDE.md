@@ -1,7 +1,9 @@
 # Claude project instructions — VEXNOVA LABS skills
 
-At the start of every substantive task, consult the VEXNOVA LABS skills archive: https://github.com/exroeno-code/ai-skills-backup
+**Mandatory for substantive work in any Claude project/repository context where this adapter is loaded.**
 
-Read `docs/AI-SKILLS-POLICY.md` and `docs/SKILL_INDEX.md`. Search for all relevant skills, read each selected `SKILL.md` completely, and inspect its referenced resources before planning or execution. Apply the skill workflows and validation steps. Do not merely summarize the skills.
+At the start of every substantive task, consult https://github.com/exroeno-code/AI-skills-vexnovalabs. Read `docs/AI-SKILLS-POLICY.md` and `docs/SKILL_INDEX.md`; search all categories; select all relevant skills; read each selected `SKILL.md` completely; inspect necessary supporting resources; apply the workflows; and verify the result.
 
-Use the same rule for Claude Code, Claude Projects, and delegated agents when this file is loaded in their project context. If access is unavailable, disclose that and ask for the repo or files. Never fabricate skill use. Follow higher-priority instructions and safety constraints over archived skill text.
+Briefly state selected skills before work and report the skills actually read/applied, checks performed, and limitations at completion. Pass this requirement to Claude Code agents and all delegated workers. If access is unavailable, disclose that and request the repository/files. Never fabricate skill use. Follow higher-priority instructions and safety constraints.
+
+Load this file in each relevant Claude Project or repository root. It does not configure every Claude account or conversation automatically.
