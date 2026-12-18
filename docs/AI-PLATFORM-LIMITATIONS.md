@@ -84,3 +84,30 @@ Sources below are vendor documentation or official help pages unless explicitly 
 ---
 
 Maintained by **VEXNOVA LABS**.
+
+
+## Additional operational findings from the latest VEXNOVA review
+
+These findings refine the controls above. They describe workflow boundaries, not universal product defects or a quality ranking. Actual features depend on the active plan, model/version, workspace configuration, connected services, and project setup.
+
+| Platform | Additional operational boundary | Required VEXNOVA safeguard |
+|---|---|---|
+| ChatGPT | Projects, memory, custom instructions, connectors, uploaded files, model access, and usage limits are account- and workspace-dependent. Context available in one chat or project must not be assumed to exist elsewhere or persist indefinitely. | Confirm the active account/workspace, model, connected tools, file availability, and relevant usage constraints. Reopen authoritative project files rather than assuming memory or prior chat context is complete. |
+| Claude | Artifacts and coding assistance can produce convincing demonstrations without a production-ready backend, durable persistence, live data integrations, complete security controls, or independent testing. | Identify which parts are UI/prototype versus implemented service behavior. Inspect backend, persistence, integrations, access controls, deployment, and tests separately; do not infer production readiness from an Artifact preview. |
+| Gemini | Gems, uploaded files, Search grounding, and Google Workspace context may be unavailable, incomplete, or stale in a particular session. Grounding does not eliminate the need to verify important claims. | Confirm which sources and integrations were actually active and covered. Open primary sources, check dates and source relevance, and identify unsupported claims rather than treating a grounded answer as automatically correct. |
+| v0 | Generated UI and full-stack code are a starting point, not a substitute for engineering review. Risks include authentication, authorization, data access, dependencies, accessibility, responsive behavior, and deployment configuration. | Review the complete diff and project architecture. Test security boundaries, dependencies, accessibility, responsive states, routes, data operations, and target-environment configuration before release. |
+| Lovable | Managed hosting and backend services can simplify initial delivery, but moving the project outside that managed environment transfers operational responsibilities to the project owner. | Before externalizing, document and verify CI/CD, environment variables, redirects, data/schema migration, monitoring/logging, security controls, availability, backups, and rollback. Confirm ownership for each responsibility. |
+| Replit | Agent planning, tests, checkpoints, and rollback features are useful workflow aids, but do not replace independent tests, backups, secret isolation, code review, or explicit production approval. | Review the plan and every changed file/diff; independently run relevant tests; keep secrets isolated; maintain backups outside a single checkpoint mechanism; approve production actions deliberately. |
+
+### Cross-platform operating rule
+
+For every task, verify the actual active environment rather than relying on a product's general feature description: plan/usage limits, enabled tools, workspace/project, repository and branch, file access, credentials/permissions, runtime, and deployment target. State any unavailable capability or unverified assumption before relying on it.
+
+### Additional official documentation supplied for this review
+
+- OpenAI, ChatGPT release notes (feature availability and product changes): https://help.openai.com/en/articles/6825453-chatgpt-release-notes
+- v0 documentation: https://v0.dev/docs
+- Lovable, external deployment/hosting: https://docs.lovable.dev/tips-tricks/external-deployment-hosting
+- Replit, Agent documentation: https://docs.replit.com/replitai/agent
+
+The research handoff also referenced the existing vendor documentation listed above. These sources support product capabilities and responsibility boundaries; they do not establish a universal benchmark, ranking, or claim that a platform is always unreliable.
