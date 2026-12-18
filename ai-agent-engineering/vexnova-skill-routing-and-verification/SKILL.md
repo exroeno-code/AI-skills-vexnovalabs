@@ -35,7 +35,7 @@ Before substantive work:
 
 1. Inspect the active workspace files, project repositories, README files, plans, designs, configuration, tests, and supplied resources that materially affect the request. Prefer current source-of-truth artifacts over chat summaries.
 2. Access the current `main` branch of `https://github.com/exroeno-code/AI-skills-vexnovalabs` or a verified current workspace copy.
-3. Read `docs/VEXNOVA-WORKSPACE-INSTRUCTIONS.md`, `docs/AI-SKILLS-POLICY.md`, the complete `docs/SKILL_INDEX.md`, `README.md`, and the applicable platform adapter (`MANUS.md`, `CHATGPT.md`, `CLAUDE.md`, `GEMINI.md`, `AGENTS.md`, or the relevant coding-agent rule).
+3. Read `README.md`, `docs/VEXNOVA-WORKSPACE-INSTRUCTIONS.md`, `docs/AI-SKILLS-POLICY.md`, the complete `docs/SKILL_INDEX.md`, and the applicable platform adapter (`MANUS.md`, `CHATGPT.md`, `CLAUDE.md`, `GEMINI.md`, `AGENTS.md`, or the relevant coding-agent rule).
 4. Search the complete index across every category against all three VEXNOVA pillars, the task's sub-steps, tools, deliverables, and verification needs. Select narrow specialist skills plus the planning, security, testing, accessibility, observability, and verification skills actually needed.
 5. Reconcile archive counts when reporting them: count the `SKILL.md` links in the index, compare them with the README total, and compare against the recursive Git tree's actual `SKILL.md` file count when supported. Check that the tree is not truncated. Distinguish indexed links, actual files, and packages that require external runtimes. Never repeat a stale hard-coded number.
 6. Read every selected repository `SKILL.md` completely. Inspect required references, templates, examples, scripts, dependencies, and licenses before using, executing, importing, or adapting them.
@@ -85,11 +85,15 @@ If a check fails, notify the user promptly before presenting the work as complet
 
 End every substantive task with a concise verification note that includes:
 
-- **Skills used:** the exact Manus and VEXNOVA skill names actually read and applied.
+- **Skills used:** exact platform-native and VEXNOVA repository skill names actually read and applied.
 - **Verification:** the checks performed and their result.
 - **Errors or limitations:** any unresolved issue, skipped check, or unavailable capability.
 
 For a simple question, the skills-used note may be one sentence. For a deliverable, include it in the handoff message without hiding failures.
+
+## Routing regression reference
+
+Use `docs/ROUTING-EVALUATION.md` as the maintained multi-pillar regression scenario. Rerun it after material changes to the index, platform adapters, routing logic, or skill archive. Update its count evidence and selected-skill rationale from the live repository; do not preserve a stale expected count.
 
 ## Safety and scope
 
