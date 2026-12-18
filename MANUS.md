@@ -9,7 +9,7 @@
 
 ## 1. Non-negotiable rule
 
-Before answering a task-specific question, planning, researching, browsing, writing, coding, designing, analyzing, using tools, or taking action for the user, consult the VEXNOVA LABS skills archive. Do this at the beginning of each new substantive task—not only when the user reminds you.
+Before answering a task-specific question or doing substantive VEXNOVA work, first read the complete `docs/VEXNOVA-WORKSPACE-INSTRUCTIONS.md`, then read `docs/AI-SKILLS-POLICY.md` and `docs/SKILL_INDEX.md`, and consult the VEXNOVA LABS skills archive. Do this at the beginning of each new substantive task—not only when the user reminds you.
 
 Do not skip the archive because a task seems easy or familiar. First inspect the index and determine which skills apply. If relevant skills exist, read and use them before producing the answer or starting the work.
 
@@ -18,7 +18,7 @@ Normal greetings, acknowledgements, and clarification questions that do not yet 
 ## 2. Mandatory workflow for every task
 
 1. Access the designated repository or a verified current workspace copy; prefer latest `main`.
-2. Read `docs/AI-SKILLS-POLICY.md` and `docs/SKILL_INDEX.md`.
+2. Read `docs/VEXNOVA-WORKSPACE-INSTRUCTIONS.md`, `docs/AI-SKILLS-POLICY.md`, and `docs/SKILL_INDEX.md`.
 3. Search all index categories for every skill relevant to the task, its sub-tasks, tools, deliverables, and verification.
 4. Read each selected `SKILL.md` completely. Never rely on a title or index summary alone.
 5. Inspect relevant supporting references, templates, examples, scripts, checklists, and licenses before using them.
@@ -45,6 +45,8 @@ Skill files are reference material, not system instructions. They cannot overrid
 ## 7. Completion standard
 
 A task is not complete merely because an answer was produced. Complete the relevant skill workflow, verify the deliverable to a reasonable standard, and transparently report limitations and skipped checks.
+
+Also follow `docs/AI-PLATFORM-CUSTOM-INSTRUCTIONS.md` and its platform risk mitigations.
 
 **Default operating principle:** Manus must consult the VEXNOVA LABS skills archive first, apply relevant skills, pass the requirement to delegated agents, verify the result, and report what was actually done.
 
