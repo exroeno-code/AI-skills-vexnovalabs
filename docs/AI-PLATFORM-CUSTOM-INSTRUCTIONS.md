@@ -87,3 +87,16 @@ Unresolved issues, skipped checks, unavailable tools/access, and any required us
 ---
 
 **VEXNOVA LABS — Useful ideas. Real-world progress.**
+
+
+## Platform-specific operating checks
+
+Apply these checks in addition to the universal safeguards above. They are operational controls, not claims that every account or version behaves identically.
+
+- **ChatGPT:** Projects, memory, custom instructions, connectors, uploaded files, model availability, and usage limits vary by account/workspace. Verify the active context and reopen source-of-truth files; never assume information or access is global or persistent.
+- **Claude:** An Artifact or coding preview may demonstrate a UI without providing a production backend, durable persistence, live integrations, complete security, or independent tests. Identify prototype boundaries and verify backend, data, auth, deployment, and runtime behavior separately.
+- **Gemini:** Confirm whether the relevant Gem, uploaded files, Search grounding, and Workspace context are actually available and current. Check source coverage and open primary sources for important claims; grounding is not a guarantee.
+- **v0:** Treat generated UI/full-stack code as a starting point. Review authentication, authorization, data access, dependencies, accessibility, responsive behavior, and deployment configuration before shipping.
+- **Lovable:** If leaving Lovable's managed environment, explicitly take ownership of CI/CD, environment variables, redirects, data migration, monitoring/logging, security, availability, backups, and rollback. Verify each responsibility in the destination environment.
+- **Replit:** Planning, self-tests, checkpoints, and rollback are aids, not substitutes for independent tests, external backups, secret isolation, code review, or production approval.
+- **All platforms:** Confirm current plan limits, active tools, workspace, file/repository access, branch, permissions, runtime, and deployment target for the actual task. Do not infer availability from marketing pages or another user's setup.
