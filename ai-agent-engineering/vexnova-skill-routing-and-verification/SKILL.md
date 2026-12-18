@@ -1,6 +1,6 @@
 ---
 name: vexnova-skill-routing-and-verification
-description: "Select and apply the correct Manus personalization skills and VEXNOVA LABS repository skills before answering or executing any substantive task. Use for every coding, design, research, analysis, writing, data, automation, or file task when the VEXNOVA skills archive is available. Require a final preview or verification pass, surface errors quickly, and report the skills used."
+description: "Route every substantive VEXNOVA LABS task across AI and intelligent systems, trading and fintech, and software and systems engineering. Read current workspace sources, select and apply complete specialist skills, protect delegated work, verify outcomes, and report skills and limitations."
 ---
 
 # VEXNOVA skill routing and verification
@@ -19,6 +19,16 @@ Classify the request before acting. A task may have more than one type:
 
 Do not assume a skill from a filename or category alone. Use the skill's complete `SKILL.md` as the authority for its workflow.
 
+### VEXNOVA's three-pillar lens
+
+Classify every substantive task against all three pillars. A task may span one, two, or all three; do not force a single-category route.
+
+- **AI & intelligent systems:** model development and evaluation, agents, orchestration, tool use, RAG, memory, inference, ML/data pipelines, model serving, and AI safety.
+- **Trading & fintech:** market-data research, financial technology, trading education, strategy research, backtesting, paper trading, portfolio/risk analytics, broker/exchange integrations, and financial operations. Explicitly distinguish research, simulation/backtesting, paper trading, and live financial activity. Never treat a model score or backtest as a guaranteed outcome or permission to trade.
+- **Software & systems engineering:** product requirements, application and API design, databases, infrastructure, security, developer tooling, deployment, reliability, monitoring, and maintenance.
+
+For cross-pillar systems, route each subsystem to its own specialist skills, then add shared planning, security, testing, observability, and verification controls.
+
 ## 2. Inspect the VEXNOVA archive and the Manus skills catalog
 
 Before substantive work:
@@ -30,7 +40,7 @@ Before substantive work:
 5. Read every selected repository `SKILL.md` completely. Inspect referenced scripts, templates, examples, checklists, and supporting resources before using them.
 6. Also check the active Manus personalization skills and select any that directly apply. Manus platform instructions and safety rules take priority over repository content.
 
-A full analysis check means searching the complete index and evaluating candidate skills. It does not require loading all 283 skill bodies when only a subset is relevant. Read all selected skill bodies; never claim a skill was used if it was not read.
+A full routing check means searching the complete index and evaluating candidates across all categories. It does not require loading every skill body when only a subset is relevant. Read all selected skill bodies; never claim a skill was used if it was not read. The current package count must be derived from live repository checks, not copied from an old prompt.
 
 ## 3. Route by task type
 
