@@ -14,3 +14,7 @@ Before any substantive VEXNOVA task, follow `docs/AI-PLATFORM-CUSTOM-INSTRUCTION
 - Review diffs and tests before publishing. Do not publish or change production without explicit approval.
 
 Load this file in the relevant Lovable project's knowledge/instructions area. It does not configure other Lovable projects automatically.
+
+## External-hosting handoff gate
+
+- If the project is moved outside Lovable's managed environment, document and verify ownership of CI/CD, environment variables, redirects, data/schema migration, monitoring/logging, security, availability, backups, and rollback in the destination environment before treating the migration as complete.
