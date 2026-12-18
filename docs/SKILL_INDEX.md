@@ -302,6 +302,54 @@ These entries preserve upstream `SKILL.md` content and license files. Supporting
 - [`linkly-ai`](../research-and-documents/external/linkly-ai/linkly-ai/SKILL.md)
 
 
+### Earlier external imports — Vibe-Skills, KiCad Happy, docmd, and agent-rules-books
+
+These 29 entries complete the earlier external import batch documented in [External Skill Imports](EXTERNAL-SKILL-IMPORTS.md). They remain upstream-authored packages; review provenance, license terms, dependencies, and missing supporting resources before activation.
+
+#### AI Agent Engineering — Vibe-Skills
+
+- [`vibe`](../ai-agent-engineering/external/vibe-skills/vibe/SKILL.md)
+
+#### Data and Knowledge — agent-rules-books
+
+- [`designing-data-intensive-applications`](../data-and-knowledge/external/agent-rules-books/designing-data-intensive-applications/SKILL.md)
+
+#### Hardware and Electronics — KiCad Happy
+
+- [`bom`](../hardware-and-electronics/external/kicad-happy/bom/SKILL.md)
+- [`datasheets`](../hardware-and-electronics/external/kicad-happy/datasheets/SKILL.md)
+- [`digikey`](../hardware-and-electronics/external/kicad-happy/digikey/SKILL.md)
+- [`element14`](../hardware-and-electronics/external/kicad-happy/element14/SKILL.md)
+- [`emc`](../hardware-and-electronics/external/kicad-happy/emc/SKILL.md)
+- [`jlcpcb`](../hardware-and-electronics/external/kicad-happy/jlcpcb/SKILL.md)
+- [`kicad`](../hardware-and-electronics/external/kicad-happy/kicad/SKILL.md)
+- [`lcsc`](../hardware-and-electronics/external/kicad-happy/lcsc/SKILL.md)
+- [`mouser`](../hardware-and-electronics/external/kicad-happy/mouser/SKILL.md)
+- [`pcbway`](../hardware-and-electronics/external/kicad-happy/pcbway/SKILL.md)
+- [`spice`](../hardware-and-electronics/external/kicad-happy/spice/SKILL.md)
+
+#### Research and Documents — docmd
+
+- [`docmd-dev`](../research-and-documents/external/docmd/docmd-dev/SKILL.md)
+- [`docmd-skills`](../research-and-documents/external/docmd/docmd-skills/SKILL.md)
+- [`docmd-writer`](../research-and-documents/external/docmd/docmd-writer/SKILL.md)
+
+#### Software Engineering — agent-rules-books
+
+- [`a-philosophy-of-software-design`](../software-engineering/external/agent-rules-books/a-philosophy-of-software-design/SKILL.md)
+- [`clean-architecture`](../software-engineering/external/agent-rules-books/clean-architecture/SKILL.md)
+- [`clean-code`](../software-engineering/external/agent-rules-books/clean-code/SKILL.md)
+- [`code-complete`](../software-engineering/external/agent-rules-books/code-complete/SKILL.md)
+- [`domain-driven-design-distilled`](../software-engineering/external/agent-rules-books/domain-driven-design-distilled/SKILL.md)
+- [`domain-driven-design`](../software-engineering/external/agent-rules-books/domain-driven-design/SKILL.md)
+- [`implementing-domain-driven-design`](../software-engineering/external/agent-rules-books/implementing-domain-driven-design/SKILL.md)
+- [`patterns-of-enterprise-application-architecture`](../software-engineering/external/agent-rules-books/patterns-of-enterprise-application-architecture/SKILL.md)
+- [`refactoring-guru`](../software-engineering/external/agent-rules-books/refactoring-guru/SKILL.md)
+- [`refactoring`](../software-engineering/external/agent-rules-books/refactoring/SKILL.md)
+- [`release-it`](../software-engineering/external/agent-rules-books/release-it/SKILL.md)
+- [`the-pragmatic-programmer`](../software-engineering/external/agent-rules-books/the-pragmatic-programmer/SKILL.md)
+- [`working-effectively-with-legacy-code`](../software-engineering/external/agent-rules-books/working-effectively-with-legacy-code/SKILL.md)
+
 ## Curated external skills — December 2026
 
 The following 48 entries are selected imports from the sources documented in [External Skill Imports](EXTERNAL-SKILL-IMPORTS.md). They are grouped by their primary use case.
