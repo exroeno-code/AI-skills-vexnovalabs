@@ -14,3 +14,8 @@ Also follow `docs/AI-PLATFORM-CUSTOM-INSTRUCTIONS.md`. **Activation:** Add this 
 
 - Verify the active account, Project/chat, model, enabled tools/connectors, uploaded files, and applicable usage limits before relying on them.
 - Do not assume memory, Project files, custom instructions, connectors, or model access are global or persistent across chats/workspaces. Reopen the authoritative VEXNOVA source files for each substantive task.
+
+
+## Additional mandatory guardrails
+
+Before substantive VEXNOVA work, also read the complete `docs/VEXNOVA-AGENT-GUARDRAILS.md` and apply its platform-specific and production-readiness checks.
