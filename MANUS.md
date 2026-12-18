@@ -9,6 +9,9 @@
 
 ## 1. Non-negotiable rule
 
+Before substantive VEXNOVA work, also read the complete `docs/VEXNOVA-AGENT-GUARDRAILS.md` and apply its platform-specific and production-readiness checks.
+
+
 Before answering a task-specific question or doing substantive VEXNOVA work, first read the complete `docs/VEXNOVA-WORKSPACE-INSTRUCTIONS.md`, then read `docs/AI-SKILLS-POLICY.md` and `docs/SKILL_INDEX.md`, and consult the VEXNOVA LABS skills archive. Do this at the beginning of each new substantive task—not only when the user reminds you.
 
 Do not skip the archive because a task seems easy or familiar. First inspect the index and determine which skills apply. If relevant skills exist, read and use them before producing the answer or starting the work.
