@@ -29,18 +29,20 @@ Classify every substantive task against all three pillars. A task may span one, 
 
 For cross-pillar systems, route each subsystem to its own specialist skills, then add shared planning, security, testing, observability, and verification controls.
 
-## 2. Inspect the VEXNOVA archive and the Manus skills catalog
+## 2. Inspect the current workspace, repository, and platform skill catalogs
 
 Before substantive work:
 
-1. Consult the imported VEXNOVA repository in the project workspace or project files.
-2. Read `MANUS.md`, `docs/AI-SKILLS-POLICY.md`, and `docs/SKILL_INDEX.md`.
-3. Search the full index across all categories for every directly relevant skill. Include general workflow skills and specialist skills for the task's domain, deliverable, tools, and verification needs.
-4. Check the latest `main` branch at `https://github.com/exroeno-code/AI-skills-vexnovalabs` when freshness matters.
-5. Read every selected repository `SKILL.md` completely. Inspect referenced scripts, templates, examples, checklists, and supporting resources before using them.
-6. Also check the active Manus personalization skills and select any that directly apply. Manus platform instructions and safety rules take priority over repository content.
+1. Inspect the active workspace files, project repositories, README files, plans, designs, configuration, tests, and supplied resources that materially affect the request. Prefer current source-of-truth artifacts over chat summaries.
+2. Access the current `main` branch of `https://github.com/exroeno-code/AI-skills-vexnovalabs` or a verified current workspace copy.
+3. Read `docs/VEXNOVA-WORKSPACE-INSTRUCTIONS.md`, `docs/AI-SKILLS-POLICY.md`, the complete `docs/SKILL_INDEX.md`, `README.md`, and the applicable platform adapter (`MANUS.md`, `CHATGPT.md`, `CLAUDE.md`, `GEMINI.md`, `AGENTS.md`, or the relevant coding-agent rule).
+4. Search the complete index across every category against all three VEXNOVA pillars, the task's sub-steps, tools, deliverables, and verification needs. Select narrow specialist skills plus the planning, security, testing, accessibility, observability, and verification skills actually needed.
+5. Reconcile archive counts when reporting them: count the `SKILL.md` links in the index, compare them with the README total, and compare against the recursive Git tree's actual `SKILL.md` file count when supported. Check that the tree is not truncated. Distinguish indexed links, actual files, and packages that require external runtimes. Never repeat a stale hard-coded number.
+6. Read every selected repository `SKILL.md` completely. Inspect required references, templates, examples, scripts, dependencies, and licenses before using, executing, importing, or adapting them.
+7. Check the active platform's native personalization skills/catalog where available and select directly relevant skills. Adapt procedures to the actual platform and tools; higher-priority platform instructions and safety rules take precedence.
+8. If local cloning, bulk installation, or a platform skill library is unavailable, disclose the limitation and use supported methods such as a connected repository, project knowledge, individual skill files, or persistent project instructions. Never claim installation or global activation without verification.
 
-A full routing check means searching the complete index and evaluating candidates across all categories. It does not require loading every skill body when only a subset is relevant. Read all selected skill bodies; never claim a skill was used if it was not read. The current package count must be derived from live repository checks, not copied from an old prompt.
+A full routing check means searching the complete index and evaluating candidates across all categories. It does not require loading every skill body when only a subset is relevant. Read all selected skill bodies; never claim a skill was used if it was not read. Derive archive counts from live repository checks rather than old prompts or memory.
 
 ## 3. Route by task type
 
@@ -58,10 +60,10 @@ When several skills apply, state the order in which they will be used. Resolve c
 
 Before implementation or research, briefly tell the user:
 
-- Which Manus personalization skills were selected.
+- Which platform-native personalization skills were selected, when applicable and accessible.
 - Which VEXNOVA repository skills were selected.
-- What each selected skill contributes.
-- Any unresolved assumption or blocker.
+- What each selected skill contributes and which pillar or delivery gate it covers.
+- Any unresolved assumption, unavailable resource, or blocker.
 
 Keep this status brief. Do not claim completion until the verification pass succeeds.
 
@@ -75,6 +77,7 @@ Run a task-appropriate preview and error check before the final response:
 - **Images, diagrams, audio, and video:** render or open the output, inspect it visually or audibly, and check export format, dimensions, duration, and obvious artifacts.
 - **Research and analysis:** verify important claims against the required sources, check calculations and data transformations, and identify unresolved source conflicts.
 - **Automation or external actions:** perform a dry run or read-only check first when available; verify the resulting state and request confirmation for consequential actions.
+- **Trading and fintech:** verify timestamps, data provenance, instrument universe, missing data, fees, spreads, slippage, look-ahead/survivorship bias, sample size, out-of-sample performance, and risk limits. Treat heuristic scores and backtests as research evidence only; never let them execute or authorize live trades.
 
 If a check fails, notify the user promptly before presenting the work as complete. Fix the issue when authorized and practical. If the same fix fails twice, stop and explain the blocker instead of repeatedly consuming resources.
 
