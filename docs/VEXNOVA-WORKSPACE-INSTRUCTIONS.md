@@ -10,6 +10,18 @@
 - The imported skills archive is the default knowledge source for substantive work in this workspace.
 - The archive contains 284 indexed skill packages/entries at the time of this document's source review. Verify the live index before repeating counts.
 
+
+## Three-pillar routing and resource checks
+
+Every substantive request must be classified across all three VEXNOVA pillars:
+- **AI & intelligent systems:** AI/ML models, agents, orchestration, retrieval, memory, evaluation, automation, and AI safety.
+- **Trading & fintech:** market-data research, trading technology, strategy research, simulation/backtesting, paper trading, portfolio/risk systems, and financial integrations. Keep research, simulation, paper trading, and live activity distinct; no model or strategy output authorizes a real trade.
+- **Software & systems engineering:** products, applications, APIs, databases, infrastructure, cybersecurity, CI/CD, monitoring, developer tools, and reliability.
+
+Cross-pillar work requires separate specialist skill routing for each affected subsystem, combined with relevant planning, security, testing, observability, and verification skills. Inspect all relevant project files and resources before acting.
+
+When quoting archive size, count `SKILL.md` links in `docs/SKILL_INDEX.md`, compare with the README total, and verify the recursive Git tree count where supported. Check for truncation and report mismatches; never rely on a stale count.
+
 ## 2. Mandatory skill workflow
 
 Before substantive work or a task-specific answer:
