@@ -14,7 +14,7 @@ This is a mandatory workspace/repository policy, not a claim that a GitHub file 
 ## Required workflow
 
 1. **Access the source.** Use the connected repository, current workspace clone, or current exported archive. Prefer the latest `main` branch. The designated repository for this workspace is `exroeno-code/AI-skills-vexnovalabs`.
-2. **Read the operating rules and index.** Read this policy and `docs/SKILL_INDEX.md` before selecting skills. Read `MANUS.md` or the relevant platform adapter when applicable.
+2. **Read the operating rules and repository context.** Read `README.md`, `docs/VEXNOVA-WORKSPACE-INSTRUCTIONS.md`, this policy, and the complete `docs/SKILL_INDEX.md` before selecting skills. Read `MANUS.md` or the relevant platform adapter when applicable.
 3. **Search the complete index.** Search all categories for skills matching the task, sub-tasks, tools, deliverables, domain, and verification needs.
 4. **Select all relevant skills.** Combine narrow specialist skills with workflow, planning, security, accessibility, testing, and verification skills when appropriate. Do not load all skill bodies indiscriminately; evaluate the full index and read the complete bodies of the selected skills.
 5. **Read before acting.** Read each selected `SKILL.md` completely. Inspect referenced checklists, scripts, templates, examples, license notices, dependencies, and supporting resources needed for the task. Inspect scripts before execution.
