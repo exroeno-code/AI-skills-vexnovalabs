@@ -11,8 +11,8 @@ A repository cannot remotely force every AI product, account, model, or conversa
 ## Required setup
 
 1. Connect the designated GitHub repository, mount a current clone, or attach the skills archive as workspace/project knowledge.
-2. Load `docs/AI-SKILLS-POLICY.md` into the target AI's persistent project/workspace/agent instructions.
-4. Load the matching platform adapter below.
+2. Load `docs/AI-SKILLS-POLICY.md` and `docs/VEXNOVA-WORKSPACE-INSTRUCTIONS.md` into the target AI's persistent project/workspace/agent instructions.
+3. Load the matching platform adapter below.
 5. Ensure the AI can read full skill folders and referenced resources, not just the README/index.
 6. For multi-agent systems, pass the policy to every worker, subagent, browser agent, and external AI service.
 7. Run a routing test with a representative multi-domain request and verify that selected skills were actually read and applied.
