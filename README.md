@@ -82,7 +82,7 @@ The repository includes instruction files and guidance for AI-assisted workflows
 - [AI Skills Policy](docs/AI-SKILLS-POLICY.md)
 - [External Skill Imports](docs/EXTERNAL-SKILL-IMPORTS.md)
 - [AI Adoption Guide](docs/AI-ADOPTION.md)
-- [Complete Skill Index](docs/SKILL_INDEX.md)
+- [Complete Skill Index](docs/SKILL_INDEX.md) · [Routing Evaluation](docs/ROUTING-EVALUATION.md)
 
 For Manus to follow this repository's guidance consistently, connect the repository to its workspace and add the contents or link of MANUS.md to its persistent project/agent instructions.
 
