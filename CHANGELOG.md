@@ -1,3 +1,9 @@
+## 2026-12-21
+
+- Added 13 MIT-licensed Instagram content skills from [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill), including local caption, hook, humanization, timing, and swipe-file utilities.
+- Added provenance and runtime limitations to `marketing-and-growth/external/instagram-agent-skill/SOURCE.md` and `docs/EXTERNAL-SKILL-IMPORTS.md`.
+- Updated `README.md` and `docs/SKILL_INDEX.md` for the new collection.
+
 # Changelog
 
 All notable repository changes are documented here.

@@ -2,7 +2,7 @@
 
 All skill packages are grouped by practical domain. Every skill retains its own folder and its supporting files.
 
-**284 skills** are archived: 121 original Claude-oriented packages, 17 EurekaClaw research skills, 43 VEXNOVA-authored skill packages, 25 first-batch external entries, 29 additional external entries, and 48 newly curated external skills.
+**297 skills** are archived: 121 original Claude-oriented packages, 17 EurekaClaw research skills, 43 VEXNOVA-authored skill packages, 25 first-batch external entries, 29 additional external entries, and 48 newly curated external skills.
 
 ## Claude skill archive
 
@@ -300,6 +300,23 @@ These entries preserve upstream `SKILL.md` content and license files. Supporting
 ### Research and Documents — Linkly AI
 
 - [`linkly-ai`](../research-and-documents/external/linkly-ai/linkly-ai/SKILL.md)
+
+### Marketing and Growth — Instagram Agent Skill
+
+- [`ig-audit`](../marketing-and-growth/external/instagram-agent-skill/skills/ig-audit/SKILL.md)
+- [`ig-caption`](../marketing-and-growth/external/instagram-agent-skill/skills/ig-caption/SKILL.md)
+- [`ig-carousel`](../marketing-and-growth/external/instagram-agent-skill/skills/ig-carousel/SKILL.md)
+- [`ig-comment`](../marketing-and-growth/external/instagram-agent-skill/skills/ig-comment/SKILL.md)
+- [`ig-dm`](../marketing-and-growth/external/instagram-agent-skill/skills/ig-dm/SKILL.md)
+- [`ig-human`](../marketing-and-growth/external/instagram-agent-skill/skills/ig-human/SKILL.md)
+- [`ig-plan`](../marketing-and-growth/external/instagram-agent-skill/skills/ig-plan/SKILL.md)
+- [`ig-profile`](../marketing-and-growth/external/instagram-agent-skill/skills/ig-profile/SKILL.md)
+- [`ig-reel`](../marketing-and-growth/external/instagram-agent-skill/skills/ig-reel/SKILL.md)
+- [`ig-reply`](../marketing-and-growth/external/instagram-agent-skill/skills/ig-reply/SKILL.md)
+- [`ig-repurpose`](../marketing-and-growth/external/instagram-agent-skill/skills/ig-repurpose/SKILL.md)
+- [`ig-story`](../marketing-and-growth/external/instagram-agent-skill/skills/ig-story/SKILL.md)
+- [`ig-viral`](../marketing-and-growth/external/instagram-agent-skill/skills/ig-viral/SKILL.md)
+
 
 
 ### Earlier external imports — Vibe-Skills, KiCad Happy, docmd, and agent-rules-books

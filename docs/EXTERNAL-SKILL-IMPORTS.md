@@ -81,3 +81,13 @@ The current archive also contains the following imports from earlier work:
 ## Scope and safety reminder
 
 These additions are curated copies of instruction files, not complete mirrors of the upstream projects. Some skill folders refer to scripts, datasets, CLIs, services, or runtime files that are not present here. Before activation, read the skill, inspect every referenced command and dependency, verify its current upstream source and license, and test in an isolated environment. A skill file is not evidence that its workflow is installed, functional, or safe.
+
+### Instagram Agent Skill — December 2026
+
+- **Source:** https://github.com/Jakeschincariol/instagram-agent-skill
+- **Imported entries:** 13 Instagram content and account-management skill instructions under `marketing-and-growth/external/instagram-agent-skill/`.
+- **License:** MIT; the upstream license is preserved with the imported package.
+- **Reviewed revision:** `d03c56bb598be770c60b201f94237e5d1a4268a6`.
+- **Included support:** five dependency-free local Python utilities, JSON data files, and the voice template.
+- **Excluded support:** upstream installer and Claude plugin metadata. The archive copy is reference-only and does not install or activate the package.
+- **Safety/limits:** the upstream documentation says the skills do not publish to Instagram, do not request passwords, and require user approval before posting. Browser automation, platform terms, account permissions, and current Instagram limits still require independent review.
