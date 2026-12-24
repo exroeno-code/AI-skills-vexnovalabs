@@ -91,3 +91,12 @@ These additions are curated copies of instruction files, not complete mirrors of
 - **Included support:** five dependency-free local Python utilities, JSON data files, and the voice template.
 - **Excluded support:** upstream installer and Claude plugin metadata. The archive copy is reference-only and does not install or activate the package.
 - **Safety/limits:** the upstream documentation says the skills do not publish to Instagram, do not request passwords, and require user approval before posting. Browser automation, platform terms, account permissions, and current Instagram limits still require independent review.
+
+## Claude Trading Skills — December 2026
+
+- **Source:** https://github.com/tradermonty/claude-trading-skills
+- **Imported entries:** 87 canonical skill packages from the upstream `skills/` directory under `finance-and-trading/external/claude-trading-skills/skills/`.
+- **Reviewed commit:** `a9328fcb2568b5af3b01a1dd3575caf4e0a7d31e`
+- **License:** MIT; the upstream `LICENSE` is preserved beside the imported packages.
+- **Import choice:** the upstream repository also contains duplicated plugin copies under `plugins/`; those copies were not imported. The canonical `skills/` packages and upstream metadata were retained.
+- **Runtime status:** reference import only. Upstream scripts, API integrations, data providers, broker/MCP integrations, and Python dependencies are not installed or activated by this change. Review each skill's prerequisites before use, and keep research, simulation, paper trading, and live execution separate.
